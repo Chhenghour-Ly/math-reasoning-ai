@@ -1,0 +1,7202 @@
+[
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "17/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-100",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-17/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "142/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "46/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-3/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-333/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-45/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-22",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-126/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-27/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "27/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "140/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "94/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "11",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-70/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-4/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-49",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "60",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "7/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-17",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-123",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "29",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-146/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-13/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "49",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-125/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "51/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "43",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "40/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-56",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "129",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "25/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-33",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "343/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "49/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "2/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "430/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "17",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-44/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "90/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "81",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "1/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "88/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "75",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "65/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-15/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-40/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "11/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "39",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "53",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "52/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-144",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "39/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-43/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "21",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-4/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-220",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-51/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-5/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "160/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "22/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-93",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "77/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "25/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "75/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "12",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-125/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "41",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-13/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-12",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-100/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-73/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "53/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "95/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "21/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "170/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-11/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "7/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-6",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-85/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-97/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-196/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "40/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-76/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "228",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "3/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "74",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-97/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "62/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "13",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "69/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "260/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-7/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-78/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "188",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "14",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "144/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "231",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "72/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-103/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "85",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-11",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "19/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "57",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-60/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "20/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-82",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "55/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "26/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-249",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "47/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "22",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "36",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-14",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "61/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "230/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "52/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "19/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-92",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-95/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-54/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "194",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-92/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-161/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "6/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "27/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-7/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "68",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-37",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-83/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-51/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-83/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "41/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-26/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-92/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-79",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-441/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-77/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "64",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-9/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-141/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-79/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "86/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-194/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-16",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "13/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "147/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "71/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-60",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-31/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "-16/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "42",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "61/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "63",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-395/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "61/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "-21/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-76/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "46/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "20/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "66/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-106/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-480",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-24",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-53",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "6",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-7/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-55/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-124",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-25/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "27",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-112",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-29/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-70/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "64",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "9/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "20/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "260",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "83/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-15",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "7/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "64/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "7/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-279/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "58/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "14/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-37/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-88/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-50/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "16/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "16",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "49",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-55/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-14",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-198",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "81/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "51/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-23/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "6",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-1",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "59/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "315",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "20/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "15",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "657/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-32/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "23/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "147/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-11/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "29",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "306",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-87",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-8/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-12",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-69/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-26",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "27/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "57/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-19/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "94/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "470/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-5/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "33/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "97",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-85/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "37/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "375/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-50",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-45",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-432/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "80",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "110/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-24",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-63/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "58/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "168",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "20",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-2/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-42",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-67",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-26/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-171/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "80/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "-17/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "0",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-1/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-122/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-57",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-12",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-7/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-34/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "5/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-31",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-256/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-19/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-88",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-15",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-84",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-59/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-44/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-68/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "22",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "42",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "85/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "98",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-9/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "490",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "54/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "8/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "504",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "11/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-71/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-168",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "9/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "42",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "46/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "342/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "87/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "94/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "21",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-34/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-48",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "54/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "0",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-65/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "64/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "207",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "33/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-15",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-32/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "32/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "97/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "25",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "15/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "43/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-189/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-1/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-114/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "164/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "34/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-20",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "350/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "1",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-72/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "28",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "-5/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-81/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-13/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "61/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "1",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-17/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "37/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-52/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "59/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "15",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "17",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "15",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "11/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-171",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-31/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "51",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-213/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "32/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "46/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "59",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-31/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-13/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-512",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-90",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "14/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-288/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "23/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-17",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "19/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-37/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-29/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-56/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-50/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "53/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-736/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-75/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "17",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "184/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "33",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-58/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "25/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-13/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-47/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-97/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "53/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-128",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-15/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-26",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-138",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "7/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-185/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "25/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "11",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "53/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "30",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "-39/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-275/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "82/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "50/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-441/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-3/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "88/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-9/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "5/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-28/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-305/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "13",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "141/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-576/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "43/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-53/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-18",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-1/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "30",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-352/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-23/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "144/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "9/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "25/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-15",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-73/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "23/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-28/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "18",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-93",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-97",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-29/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-113/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "100/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-13/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-168/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "43/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "104",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-85/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-35/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-41/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "-19/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-158/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-81/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "3/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-184/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "25/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "7/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "138",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "34/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-25",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "63/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-15/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-33",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "686/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "13/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "5/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "29",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-39",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-111/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "36",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "80/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-9/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-27/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-65/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-1/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "50/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "39/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "65/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "171/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "11",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-29/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "230",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "57/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "11",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-28/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-67/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "33",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "77/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "28/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "29/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-105/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-23",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-11/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "0",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-13",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-124/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "29/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-184/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "14/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "23",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "88",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "43/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-37/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "259/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "41/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "42",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-89/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "28/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-68/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "3/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "56/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "83/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-5/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "259/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "48/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-16",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "82",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "37/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "39",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "144/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "1/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "117/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-20",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "82/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-31",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-15",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "24",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-36",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-45/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-65",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-107/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-355/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-5/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "3/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "28",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "19/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-26",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-104/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-93/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "-16/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-295/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "61/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "31",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-23/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "93/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-118/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "280/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-31/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "-10/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "76/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-58/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-36",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-25/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "83/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "11/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "35",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-5/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "61/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "162/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-29",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "17/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-216/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "4/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-23/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-68",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "58",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-116/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "776/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "69/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-81/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-24",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "41/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "5/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-148",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "70/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-2/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "693/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "13/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "73/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "250",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-100/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-41",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "29/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "11/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-392",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "76/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-27/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "32/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-71/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-50/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-284/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-88/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-17/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "468/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-57/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-35/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-38/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "18/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-16",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-48",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-23/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "59/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "424/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "5/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-88/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "29",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "26/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "-11/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "279/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "-63/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "159/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "73/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-23/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "92/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-49/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-113/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "44",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-11/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "51",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-25",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "9/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-194/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "24/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-87/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "44",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "28/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "75/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "-539/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "92/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "19/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-34",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-9/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "64/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "40",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-93",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "71/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "61",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "82/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-22",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-34",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-89/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "690",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-75/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-97/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-180",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "83/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-59/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-40/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-89/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "19/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "130",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "7/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-61/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "63/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "83/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "115/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "11/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-18/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "20",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "-10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "51/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "15/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-42/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "425/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "21/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-22",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "99",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-46/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "45/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "27/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-1/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "200/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-38",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-52/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "204",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-1/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "27",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-85/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "39/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "74/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-344/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-83/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "-1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-213/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-63",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-79/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-81/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-24/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-39/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-81/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "19/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-189/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "43/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-31",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "70",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "46/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "157/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-485/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "49/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "41/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-66/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "64/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "39/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "801",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-91/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-59/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-265/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-48",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "74/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-147",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-54",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-68/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "54",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-2/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "39",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-595",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "73/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-52/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "56/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "29/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "13/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "80",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "38",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-40/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "38/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "13/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-35",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "73/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "136/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "52",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-84",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "21/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-3/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-26/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "261/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-25/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "123/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-115/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-55/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-68/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "110",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "93",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-32/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "26/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "31/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "17/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "20",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-23/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-17",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-62",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "7/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-244/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "61/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-297/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "95/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-78/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-48/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "-51/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-35/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-38/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-54",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "44",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "10/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "301/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "60",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "100/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "132",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-19",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "45/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-70",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-48/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "5/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "92",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-57/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-59/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-41/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-104",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-39/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-19/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "-161/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "61",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-57/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "21",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "39",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "59/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-518/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "97",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "12",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-285/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-28/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-87",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-54/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "13",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-392/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-21/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "92/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "231/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "31/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-155/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "540",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "1/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-59/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-360",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "7/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-46/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "39",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-39/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-13/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "55/6",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-91/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "0",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-33",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "1/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "14",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "228/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "47/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "11/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "165/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-78/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-77/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-581/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-35/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-11",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-21/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "1/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "46/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-432",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-39/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "30",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-132",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "59/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-51/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "74",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "43/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "57/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "39",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "47/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "27/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-11",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-33/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-61/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "114",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-58/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-31/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-256/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-28",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "53/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-65",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-20/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "7/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-85",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "36/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "7/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "468/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-21",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "41/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-24/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "2/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "101/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-39/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-68/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "55/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-1",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-41/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "59/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-688/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-85/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-73/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "-441/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "61/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-38",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "25",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-58/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "33",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "8/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-17",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-370/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-77/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-2/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-549/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-72",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-72",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "95/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "49/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-9/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-24",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "10/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-75/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-22",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "17/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "-31/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-222",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-60",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-109/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-44",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "19/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "424",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "91/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "20/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-108/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "98/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "3/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "148",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-37/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "91/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-135/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "21/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-2/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-160/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "45/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "31/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-97/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-25/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "119/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-26",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "17/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-85/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "637",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "23/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "85/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "68/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "-46",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-135/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-77/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-686",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-41/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "7/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "460/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-23/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "24",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-164/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "17/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-12",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "96",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-26/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-66/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "232/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "35/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "53/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-376/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "65",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "77",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-85",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "73/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "6",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-92/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-19/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "12",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-2/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "-10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-511/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-25/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-7",
+    "c": "-26/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-441/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-51/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "57/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "6",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-35/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-96/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-38/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "27",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "36",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "37",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "88",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-170/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "44/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "13/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "150",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "47/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "623/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "23/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "46",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-36",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "13/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-39",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-10/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "3/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "13/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "30",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "74/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-28/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-93/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-16/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-98",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "455/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "2/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "17",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-4",
+    "b": "0",
+    "c": "-4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "73/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "53/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "36/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-20",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "2/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-39",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-1/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "11/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-312/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "10/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "89/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "225/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "97/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-93/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "310/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "57/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-100",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "71/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-13",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "441/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-47",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "11/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-250",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-61/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "0",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "22/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "33",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "49",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "16/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "-51/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-31",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-58",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "97/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-73",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-51/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "840",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "32",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "31/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "40",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-83/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "56/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "33/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-51/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-9",
+    "b": "0",
+    "c": "-21",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-97/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "7",
+    "c": "62/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "570",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-52/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-1",
+    "c": "-17/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "312/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "26/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "9",
+    "c": "11/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-110",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "37/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-10/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "261",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-7/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-16/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-308/3",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "19",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-22",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "97/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "-7/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "356/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-7/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-70",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "51",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "96/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "72/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "93/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-13",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-44/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-93/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-21/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "71",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "220/9",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-56",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "-27/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "3",
+    "b": "0",
+    "c": "-111/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-31",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "39/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "189/8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-33/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "11/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "9/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "63/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "13/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "76/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-9/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "-39",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-48",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "29/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "43/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "96",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "31/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-37/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-25/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "28/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "10",
+    "c": "129/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-124",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "93/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-11/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-65",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-61/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "14",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-93",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "31/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "17/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "27",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "53/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "-62/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-8",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-97/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "-59",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-8",
+    "b": "0",
+    "c": "-80",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "79/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-6",
+    "b": "0",
+    "c": "-9/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-23/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "12",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-15",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "94/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "-10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-2",
+    "b": "0",
+    "c": "-40",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "11/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-10",
+    "c": "-157/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "-16",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "84/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "6",
+    "c": "41/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-15/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-80",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "8/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "8",
+    "b": "0",
+    "c": "-504/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "77/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "91/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "141/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-70/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "8",
+    "c": "19/7",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "133/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "100/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "33/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-10",
+    "b": "0",
+    "c": "-460",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "53/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "6",
+    "b": "0",
+    "c": "106",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-53/6",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "1",
+    "c": "13/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "28/5",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-80/9",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "4",
+    "c": "137/10",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-7",
+    "b": "0",
+    "c": "-259/10",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-78/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "3",
+    "c": "37/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "65",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-93/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "250",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "67/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-2",
+    "c": "-4/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "59/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "3/5",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-1",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "65/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-100/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "25/4",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "2",
+    "b": "0",
+    "c": "-31/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "63/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-5",
+    "c": "33/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-3",
+    "b": "0",
+    "c": "-108/7",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "4/3",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-9",
+    "c": "-163/8",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "4",
+    "b": "0",
+    "c": "-27",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-27/2",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-6",
+    "c": "-133/6",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "10",
+    "b": "0",
+    "c": "-95",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "79/10",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-4",
+    "c": "68/3",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "5",
+    "b": "0",
+    "c": "-57",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "85/8",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-8",
+    "c": "-114/5",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "7",
+    "b": "0",
+    "c": "63",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "25/7",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "5",
+    "c": "0",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-5",
+    "b": "0",
+    "c": "-25/4",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-89/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "2",
+    "c": "56/9",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "9",
+    "b": "0",
+    "c": "603/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "-55/4",
+    "rule": "STOP"
+  },
+  {
+    "a": "1",
+    "b": "-3",
+    "c": "-75/2",
+    "rule": "SUBTRACT_CONSTANT"
+  },
+  {
+    "a": "-1",
+    "b": "0",
+    "c": "-7/2",
+    "rule": "DIVIDE_COEFFICIENT"
+  },
+  {
+    "a": "1",
+    "b": "0",
+    "c": "8/5",
+    "rule": "STOP"
+  }
+]

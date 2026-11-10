@@ -1,0 +1,131 @@
+{
+  "checkpoint": "models/v2_rules_1793746727636482000/best_model.npz",
+  "checkpoint_sha256": "9077a41fc7e2c1904e917fd652e629b8ebe55402926e028aa839343c8f8f948d",
+  "dataset_sha256": {
+    "test_id": "e95a994b62c3d6a22b0d7d8300ef71466f3169d45588a60ee51cc19ee24e2d20",
+    "test_combined": "19b85b6424c56d4eeeb88338c3c5d9fb5ff116dd4f2fdccf38f490e2bd2f088e"
+  },
+  "max_states": [
+    2,
+    3,
+    4
+  ],
+  "max_depth": 2,
+  "states_definition": "Dequeued states including terminal; visited counts enqueued unique equations",
+  "guide_loading_seconds": 0.011129749938845634,
+  "numpy_version": "2.5.4",
+  "python_version": "3.12.16",
+  "training_or_tuning": false,
+  "summaries": {
+    "test_id_budget_2": {
+      "bfs": {
+        "count": 300,
+        "success_rate": 1.0,
+        "mean_states_explored": 1.6666666666666667,
+        "total_seconds": 0.002801320399157703,
+        "failures": {}
+      },
+      "guided": {
+        "count": 300,
+        "success_rate": 1.0,
+        "mean_states_explored": 1.6666666666666667,
+        "total_seconds": 0.004488913342356682,
+        "failures": {}
+      }
+    },
+    "test_id_budget_3": {
+      "bfs": {
+        "count": 300,
+        "success_rate": 1.0,
+        "mean_states_explored": 1.6666666666666667,
+        "total_seconds": 0.0025587136624380946,
+        "failures": {}
+      },
+      "guided": {
+        "count": 300,
+        "success_rate": 1.0,
+        "mean_states_explored": 1.6666666666666667,
+        "total_seconds": 0.004116909462027252,
+        "failures": {}
+      }
+    },
+    "test_id_budget_4": {
+      "bfs": {
+        "count": 300,
+        "success_rate": 1.0,
+        "mean_states_explored": 1.6666666666666667,
+        "total_seconds": 0.0026488391449674964,
+        "failures": {}
+      },
+      "guided": {
+        "count": 300,
+        "success_rate": 1.0,
+        "mean_states_explored": 1.6666666666666667,
+        "total_seconds": 0.004146795719861984,
+        "failures": {}
+      }
+    },
+    "test_combined_budget_2": {
+      "bfs": {
+        "count": 600,
+        "success_rate": 0.0,
+        "mean_states_explored": 2.0,
+        "total_seconds": 0.01223999063950032,
+        "failures": {
+          "state_budget": 600
+        }
+      },
+      "guided": {
+        "count": 600,
+        "success_rate": 0.0,
+        "mean_states_explored": 2.0,
+        "total_seconds": 0.020813178969547153,
+        "failures": {
+          "state_budget": 600
+        }
+      }
+    },
+    "test_combined_budget_3": {
+      "bfs": {
+        "count": 600,
+        "success_rate": 0.0,
+        "mean_states_explored": 3.0,
+        "total_seconds": 0.015866418601945043,
+        "failures": {
+          "state_budget": 600
+        }
+      },
+      "guided": {
+        "count": 600,
+        "success_rate": 0.6366666666666667,
+        "mean_states_explored": 3.0,
+        "total_seconds": 0.026545709581114352,
+        "failures": {
+          "state_budget": 218
+        }
+      }
+    },
+    "test_combined_budget_4": {
+      "bfs": {
+        "count": 600,
+        "success_rate": 1.0,
+        "mean_states_explored": 4.0,
+        "total_seconds": 0.02086136129219085,
+        "failures": {}
+      },
+      "guided": {
+        "count": 600,
+        "success_rate": 1.0,
+        "mean_states_explored": 3.3633333333333333,
+        "total_seconds": 0.02889236540067941,
+        "failures": {}
+      }
+    }
+  },
+  "limitations": [
+    "Only two simplifying rules; this small search space does not establish scalable search ability.",
+    "Timings are single-pass wall-clock measurements, exclude model loading, and include neural inference.",
+    "Previously evaluated V2 test splits reused for comparison; not a new independent generalization claim.",
+    "Both methods use exact goal checks; guide only prioritizes mathematically legal actions."
+  ]
+}

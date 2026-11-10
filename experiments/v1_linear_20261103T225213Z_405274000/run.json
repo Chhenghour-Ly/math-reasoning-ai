@@ -1,0 +1,46 @@
+{
+  "config": {
+    "architecture": [
+      3,
+      32,
+      32,
+      1
+    ],
+    "model_seed": 42,
+    "shuffle_seed": 43,
+    "learning_rate": 0.01,
+    "batch_size": 128,
+    "max_epochs": 1000,
+    "patience": 100,
+    "min_delta": 1e-07
+  },
+  "selected": {
+    "epoch": 992,
+    "train_mse": 0.0035621463503460768,
+    "validation_mse": 0.003868799689985461,
+    "train_raw_mse": 0.4964493637236178,
+    "validation_raw_mse": 0.5391870393760806
+  },
+  "epochs_completed": 1000,
+  "stop_reason": "epoch_budget",
+  "elapsed_seconds": 1.7546929999953136,
+  "numpy_version": "2.5.4",
+  "python_version": "3.12.16",
+  "data_sha256": {
+    "train": "f215491a77363587dc193d6e2f5e0695390404f82b122043ab8838db94fd5dbe",
+    "validation": "884217417114b33e2f4a786f053efa4ca5a248e171523253862a71bb82c24e37"
+  },
+  "dataset_seeds": {
+    "train": 101,
+    "validation": 102
+  },
+  "normalization": "train-only population mean/std for inputs and target; zero std replaced by 1",
+  "objective": "normalized MSE",
+  "test_data_used": false,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "checkpoint": "models/v1_linear_20261103T225213Z_405274000/best_model.npz"
+}

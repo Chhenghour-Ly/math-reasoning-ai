@@ -1,0 +1,572 @@
+{
+  "numerical": {
+    "test_id": {
+      "V1": {
+        "count": 1000,
+        "mae": 0.5378067336542522,
+        "rmse": 0.7183299051611499,
+        "accuracy": {
+          "0.01": 0.016,
+          "0.1": 0.126,
+          "0.5": 0.554,
+          "1.0": 0.879
+        },
+        "exact_equation_satisfaction_rate": 0.0,
+        "median_batch_seconds": 8.129100001497136e-05,
+        "timing_repeats_seconds": [
+          8.245899994108186e-05,
+          8.04999999672873e-05,
+          8.129100001497136e-05
+        ],
+        "symbolic_proof_rate": null
+      },
+      "algebraic": {
+        "count": 1000,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "accuracy": {
+          "0.01": 1.0,
+          "0.1": 1.0,
+          "0.5": 1.0,
+          "1.0": 1.0
+        },
+        "exact_equation_satisfaction_rate": 1.0,
+        "median_batch_seconds": 2.167000047847978e-06,
+        "timing_repeats_seconds": [
+          2.8750000637955964e-06,
+          2.167000047847978e-06,
+          1.9999999949504854e-06
+        ],
+        "symbolic_proof_rate": null
+      }
+    },
+    "test_ood": {
+      "V1": {
+        "count": 1000,
+        "mae": 256.33617200342945,
+        "rmse": 298.9581582363684,
+        "accuracy": {
+          "0.01": 0.0,
+          "0.1": 0.0,
+          "0.5": 0.0,
+          "1.0": 0.0
+        },
+        "exact_equation_satisfaction_rate": 0.0,
+        "median_batch_seconds": 8.170799992512912e-05,
+        "timing_repeats_seconds": [
+          8.654099997329467e-05,
+          8.170799992512912e-05,
+          8.124999999381544e-05
+        ],
+        "symbolic_proof_rate": null
+      },
+      "algebraic": {
+        "count": 1000,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "accuracy": {
+          "0.01": 1.0,
+          "0.1": 1.0,
+          "0.5": 1.0,
+          "1.0": 1.0
+        },
+        "exact_equation_satisfaction_rate": 1.0,
+        "median_batch_seconds": 2.041000016106409e-06,
+        "timing_repeats_seconds": [
+          4.249999847161234e-06,
+          1.9579999843699625e-06,
+          2.041000016106409e-06
+        ],
+        "symbolic_proof_rate": null
+      }
+    }
+  },
+  "symbolic": {
+    "one_step": {
+      "deterministic_None": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": null,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.0021849919980923005,
+        "timing_totals_seconds": [
+          0.002200332999791499,
+          0.002136621998715782,
+          0.0021849919980923005
+        ],
+        "rule_accuracy": 1.0,
+        "failures": {}
+      },
+      "V2_learned_None": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": null,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.0051340509999135975,
+        "timing_totals_seconds": [
+          0.005327706999651127,
+          0.0051340509999135975,
+          0.005113452999239598
+        ],
+        "rule_accuracy": 1.0,
+        "failures": {}
+      },
+      "BFS_2": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": 2,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.002641372996777136,
+        "timing_totals_seconds": [
+          0.0026890439980888914,
+          0.002641372996777136,
+          0.0026127840001208824
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "V3_guided_2": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": 2,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.004147927000076379,
+        "timing_totals_seconds": [
+          0.004185388997939299,
+          0.004147927000076379,
+          0.0040985989980981685
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "BFS_3": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": 3,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.00259119700035626,
+        "timing_totals_seconds": [
+          0.002599655002313739,
+          0.00259119700035626,
+          0.0025862359996153828
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "V3_guided_3": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": 3,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.004131213999926331,
+        "timing_totals_seconds": [
+          0.004194923998056765,
+          0.0041054260027522105,
+          0.004131213999926331
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "BFS_4": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": 4,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.002685531995666679,
+        "timing_totals_seconds": [
+          0.0026436230002673256,
+          0.00273107300108677,
+          0.002685531995666679
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "V3_guided_4": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 300,
+        "state_budget": 4,
+        "mean_states": 1.6666666666666667,
+        "median_total_seconds": 0.004207959997302169,
+        "timing_totals_seconds": [
+          0.004539664000731136,
+          0.004179045999080699,
+          0.004207959997302169
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      }
+    },
+    "combined": {
+      "deterministic_None": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 600,
+        "state_budget": null,
+        "mean_states": 3.0,
+        "median_total_seconds": 0.010833962001470354,
+        "timing_totals_seconds": [
+          0.010848255999235334,
+          0.010816051000574589,
+          0.010833962001470354
+        ],
+        "rule_accuracy": 1.0,
+        "failures": {}
+      },
+      "V2_learned_None": {
+        "complete_solution_rate": 0.77,
+        "verified_solution_rate": 0.77,
+        "verification_rate_given_completion": 1.0,
+        "count": 600,
+        "state_budget": null,
+        "mean_states": 2.77,
+        "median_total_seconds": 0.019998739004904564,
+        "timing_totals_seconds": [
+          0.02016229000241765,
+          0.01997999200079903,
+          0.019998739004904564
+        ],
+        "rule_accuracy": 0.6616666666666666,
+        "failures": {
+          "premature_stop": 138
+        }
+      },
+      "BFS_2": {
+        "complete_solution_rate": 0.0,
+        "verified_solution_rate": 0.0,
+        "verification_rate_given_completion": null,
+        "count": 600,
+        "state_budget": 2,
+        "mean_states": 2.0,
+        "median_total_seconds": 0.012664143004485595,
+        "timing_totals_seconds": [
+          0.012729844000432422,
+          0.012660460002507534,
+          0.012664143004485595
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 600
+        }
+      },
+      "V3_guided_2": {
+        "complete_solution_rate": 0.0,
+        "verified_solution_rate": 0.0,
+        "verification_rate_given_completion": null,
+        "count": 600,
+        "state_budget": 2,
+        "mean_states": 2.0,
+        "median_total_seconds": 0.021537356003591412,
+        "timing_totals_seconds": [
+          0.02153610600043976,
+          0.021537356003591412,
+          0.02157072799877824
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 600
+        }
+      },
+      "BFS_3": {
+        "complete_solution_rate": 0.0,
+        "verified_solution_rate": 0.0,
+        "verification_rate_given_completion": null,
+        "count": 600,
+        "state_budget": 3,
+        "mean_states": 3.0,
+        "median_total_seconds": 0.016447190998633232,
+        "timing_totals_seconds": [
+          0.016532275997633405,
+          0.01636623099989265,
+          0.016447190998633232
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 600
+        }
+      },
+      "V3_guided_3": {
+        "complete_solution_rate": 0.6366666666666667,
+        "verified_solution_rate": 0.6366666666666667,
+        "verification_rate_given_completion": 1.0,
+        "count": 600,
+        "state_budget": 3,
+        "mean_states": 3.0,
+        "median_total_seconds": 0.027165956998715046,
+        "timing_totals_seconds": [
+          0.027165956998715046,
+          0.02704372300149771,
+          0.027195732001246142
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 218
+        }
+      },
+      "BFS_4": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 600,
+        "state_budget": 4,
+        "mean_states": 4.0,
+        "median_total_seconds": 0.02056540900048276,
+        "timing_totals_seconds": [
+          0.02075381499867035,
+          0.02056540900048276,
+          0.02041544600092493
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "V3_guided_4": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 600,
+        "state_budget": 4,
+        "mean_states": 3.3633333333333333,
+        "median_total_seconds": 0.028958260000308655,
+        "timing_totals_seconds": [
+          0.02930875500055663,
+          0.02884304499980317,
+          0.028958260000308655
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      }
+    },
+    "numeric_ood": {
+      "deterministic_None": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 1000,
+        "state_budget": null,
+        "mean_states": 3.0,
+        "median_total_seconds": 0.018382398998028293,
+        "timing_totals_seconds": [
+          0.01841404200354191,
+          0.018382398998028293,
+          0.018314488996793443
+        ],
+        "rule_accuracy": 1.0,
+        "failures": {}
+      },
+      "V2_learned_None": {
+        "complete_solution_rate": 0.889,
+        "verified_solution_rate": 0.889,
+        "verification_rate_given_completion": 1.0,
+        "count": 1000,
+        "state_budget": null,
+        "mean_states": 2.808,
+        "median_total_seconds": 0.034826726003529984,
+        "timing_totals_seconds": [
+          0.035219554001059805,
+          0.03480345400112128,
+          0.034826726003529984
+        ],
+        "rule_accuracy": 0.77,
+        "failures": {
+          "invalid_or_noop": 30,
+          "premature_stop": 81
+        }
+      },
+      "BFS_2": {
+        "complete_solution_rate": 0.0,
+        "verified_solution_rate": 0.0,
+        "verification_rate_given_completion": null,
+        "count": 1000,
+        "state_budget": 2,
+        "mean_states": 2.0,
+        "median_total_seconds": 0.02167988700080059,
+        "timing_totals_seconds": [
+          0.022234772998444896,
+          0.02167988700080059,
+          0.021549343003471222
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 1000
+        }
+      },
+      "V3_guided_2": {
+        "complete_solution_rate": 0.0,
+        "verified_solution_rate": 0.0,
+        "verification_rate_given_completion": null,
+        "count": 1000,
+        "state_budget": 2,
+        "mean_states": 2.0,
+        "median_total_seconds": 0.03686335999896073,
+        "timing_totals_seconds": [
+          0.037244566993877015,
+          0.03686335999896073,
+          0.03676402700102699
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 1000
+        }
+      },
+      "BFS_3": {
+        "complete_solution_rate": 0.0,
+        "verified_solution_rate": 0.0,
+        "verification_rate_given_completion": null,
+        "count": 1000,
+        "state_budget": 3,
+        "mean_states": 3.0,
+        "median_total_seconds": 0.028232868002305622,
+        "timing_totals_seconds": [
+          0.028232868002305622,
+          0.03769546699777493,
+          0.02807445400094366
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 1000
+        }
+      },
+      "V3_guided_3": {
+        "complete_solution_rate": 0.935,
+        "verified_solution_rate": 0.935,
+        "verification_rate_given_completion": 1.0,
+        "count": 1000,
+        "state_budget": 3,
+        "mean_states": 3.0,
+        "median_total_seconds": 0.044150307004429123,
+        "timing_totals_seconds": [
+          0.044476774997974644,
+          0.044150307004429123,
+          0.043958901998166766
+        ],
+        "rule_accuracy": null,
+        "failures": {
+          "state_budget": 65
+        }
+      },
+      "BFS_4": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 1000,
+        "state_budget": 4,
+        "mean_states": 4.0,
+        "median_total_seconds": 0.034840822998830845,
+        "timing_totals_seconds": [
+          0.03526638700236617,
+          0.034840822998830845,
+          0.034685736999790606
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      },
+      "V3_guided_4": {
+        "complete_solution_rate": 1.0,
+        "verified_solution_rate": 1.0,
+        "verification_rate_given_completion": 1.0,
+        "count": 1000,
+        "state_budget": 4,
+        "mean_states": 3.065,
+        "median_total_seconds": 0.04538372099796106,
+        "timing_totals_seconds": [
+          0.046582172999023896,
+          0.04520044499713549,
+          0.04538372099796106
+        ],
+        "rule_accuracy": null,
+        "failures": {}
+      }
+    }
+  },
+  "source_sha256": {
+    "models/v1_linear_20261103T225213Z_405274000/best_model.npz": "6a35ae83c49ca581324694fb8d45a7482a1ed2308b4907f1392de47c700b5921",
+    "models/v2_rules_1793746727636482000/best_model.npz": "9077a41fc7e2c1904e917fd652e629b8ebe55402926e028aa839343c8f8f948d",
+    "data/linear_equations_v1/metadata.json": "471740a2cab7c05f03eeb24c72ce5e3a611666995b52312b54c8fe3b119472ab",
+    "data/v2_rules_1793746727636482000/train.json": "d6b661a9a4554acee7db48f21017a08b45e0ac47528547bfe09036e6d6c63fda",
+    "data/v2_rules_1793746727636482000/validation.json": "fc27d05ec689ea220ecb42b62e778c29d82b0a381da611c3f8079704d0f4cfb5",
+    "data/v2_rules_1793746727636482000/test_id.json": "e95a994b62c3d6a22b0d7d8300ef71466f3169d45588a60ee51cc19ee24e2d20",
+    "data/v2_rules_1793746727636482000/test_combined.json": "19b85b6424c56d4eeeb88338c3c5d9fb5ff116dd4f2fdccf38f490e2bd2f088e",
+    "data/linear_equations_v1/test_id.csv": "d944fe96de0aac4433392ef4f595fba54446d79e20f3acd6ba73b17d2166b46d",
+    "data/linear_equations_v1/test_ood.csv": "f8abf9b408ce54ae6aed9a20c64a59aa4026cd82f45b83baa9cf59a6d612eb42",
+    "experiments/v1_linear_20261103T225213Z_405274000/run.json": "80108effb274c5adf514856aeab1f2490ade4293f7da44b4769038639e0274dd",
+    "experiments/v2_rules_1793746727636482000/results.json": "97a6c33871d86faac1918c6c443c04e92b8b7e26af2279d2da734d04e23c96da"
+  },
+  "config": {
+    "repeats": 3,
+    "state_budgets": [
+      2,
+      3,
+      4
+    ],
+    "max_depth": 2,
+    "numerical_tolerances": [
+      0.01,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "V2_max_decisions": 4,
+    "timing": "perf_counter; warmup; alternating order; batch numerical versus per-equation symbolic; exclude loading"
+  },
+  "seeds": {
+    "V1_model": 42,
+    "V1_shuffle": 43,
+    "V1_data": [
+      101,
+      102,
+      103,
+      104
+    ],
+    "V2_model": 205,
+    "V2_shuffle": 206,
+    "V2_data": [
+      201,
+      202,
+      203,
+      204
+    ],
+    "evaluation_randomness": null
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    }
+  },
+  "model_loading_seconds": 0.010230832999923223,
+  "training_or_test_tuning": false,
+  "definitions": {
+    "verified_solution_rate": "Exact verified completed solutions / all equations",
+    "conditional_verification": "Verified completed solutions / completed; null when none complete",
+    "states": "Search: dequeued including terminal; V2: rule decisions; deterministic: proof states. Not interchangeable work units.",
+    "rule_accuracy": "Initial-state canonical subtract-before-divide label; not a proof-completion metric"
+  },
+  "limitations": [
+    "One trained seed each; timing repeats are not independent learning runs.",
+    "Previously inspected test sets reused; no fresh confirmatory holdout or tuning.",
+    "Combined states also change c ranges; numerical OOD shifts multiple magnitudes together.",
+    "Exact symbolic outputs and approximate neural outputs have separate task metrics; no overall winner score.",
+    "Tiny two-rule search space; runtimes are noisy and do not establish scalable search advantage.",
+    "V2 inference may reach intermediate states seen in training; held-out initial records are disjoint."
+  ]
+}

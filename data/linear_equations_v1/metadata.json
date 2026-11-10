@@ -1,0 +1,67 @@
+{
+  "equation": "a*x + b = c; x = (c-b)/a",
+  "inputs": [
+    "a",
+    "b",
+    "c"
+  ],
+  "target": "x",
+  "splits": {
+    "train": {
+      "size": 4000,
+      "seed": 101
+    },
+    "validation": {
+      "size": 1000,
+      "seed": 102
+    },
+    "test_id": {
+      "size": 1000,
+      "seed": 103
+    },
+    "test_ood": {
+      "size": 1000,
+      "seed": 104
+    }
+  },
+  "ranges_inclusive": {
+    "id": {
+      "abs_a": [
+        1,
+        10
+      ],
+      "b": [
+        -20,
+        20
+      ],
+      "x": [
+        -20,
+        20
+      ],
+      "c": [
+        -220,
+        220
+      ]
+    },
+    "ood": {
+      "abs_a": [
+        21,
+        30
+      ],
+      "abs_b": [
+        50,
+        100
+      ],
+      "abs_x": [
+        50,
+        100
+      ],
+      "abs_c": [
+        950,
+        3100
+      ]
+    }
+  },
+  "sampling": "Uniform independent integer a,b,x; derive c=a*x+b; reject duplicate (a,b,c) globally.",
+  "ood_purpose": "Extrapolation to larger coefficient and solution magnitudes."
+}

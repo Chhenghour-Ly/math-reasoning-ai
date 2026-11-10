@@ -1,0 +1,12 @@
+{
+  "include": ["02-math-ai/ai"],
+  "extraPaths": [
+    "02-math-ai/ai",
+    "02-math-ai/ai/v1_learning",
+    "02-math-ai/ai/v2_reasoning",
+    "02-math-ai/ai/v3_hybrid"
+  ],
+  "venvPath": ".",
+  "venv": ".venv",
+  "typeCheckingMode": "standard"
+}

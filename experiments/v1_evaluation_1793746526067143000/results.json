@@ -1,0 +1,227 @@
+{
+  "checkpoint": "models/v1_linear_20261103T225213Z_405274000/best_model.npz",
+  "checkpoint_sha256": "6a35ae83c49ca581324694fb8d45a7482a1ed2308b4907f1392de47c700b5921",
+  "accuracy_definition": "fraction with abs(prediction-exact_x) <= tolerance; original solution units",
+  "failure_definition": "top 10 errors > 0.5 per split, descending absolute error",
+  "test_tuning": false,
+  "preprocessing": "unchanged train-only statistics from checkpoint",
+  "numpy_version": "2.5.4",
+  "splits": {
+    "test_id": {
+      "count": 1000,
+      "mae": 0.5378067336542522,
+      "rmse": 0.7183299051611499,
+      "accuracy": {
+        "0.01": 0.016,
+        "0.1": 0.126,
+        "0.5": 0.554,
+        "1.0": 0.879
+      },
+      "algebraic_baseline": {
+        "count": 1000,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "accuracy": {
+          "0.01": 1.0,
+          "0.1": 1.0,
+          "0.5": 1.0,
+          "1.0": 1.0
+        }
+      },
+      "data_sha256": "d944fe96de0aac4433392ef4f595fba54446d79e20f3acd6ba73b17d2166b46d",
+      "failure_examples": [
+        {
+          "a": 1,
+          "b": 8,
+          "c": -12,
+          "exact_x": -20.0,
+          "predicted_x": -15.849042302726847,
+          "absolute_error": 4.150957697273153
+        },
+        {
+          "a": -1,
+          "b": -10,
+          "c": 10,
+          "exact_x": -20.0,
+          "predicted_x": -15.894565194009635,
+          "absolute_error": 4.105434805990365
+        },
+        {
+          "a": -1,
+          "b": 20,
+          "c": 1,
+          "exact_x": 19.0,
+          "predicted_x": 15.890457534845378,
+          "absolute_error": 3.1095424651546217
+        },
+        {
+          "a": -1,
+          "b": -4,
+          "c": -24,
+          "exact_x": 20.0,
+          "predicted_x": 17.03878254697333,
+          "absolute_error": 2.96121745302667
+        },
+        {
+          "a": -2,
+          "b": -1,
+          "c": -23,
+          "exact_x": 11.0,
+          "predicted_x": 13.90143000330629,
+          "absolute_error": 2.90143000330629
+        },
+        {
+          "a": -1,
+          "b": 3,
+          "c": 22,
+          "exact_x": -19.0,
+          "predicted_x": -16.219040897384858,
+          "absolute_error": 2.7809591026151423
+        },
+        {
+          "a": 4,
+          "b": 1,
+          "c": -27,
+          "exact_x": -7.0,
+          "predicted_x": -9.434776449366653,
+          "absolute_error": 2.4347764493666535
+        },
+        {
+          "a": -2,
+          "b": 3,
+          "c": -19,
+          "exact_x": 11.0,
+          "predicted_x": 13.276127554871676,
+          "absolute_error": 2.2761275548716764
+        },
+        {
+          "a": -1,
+          "b": -12,
+          "c": -30,
+          "exact_x": 18.0,
+          "predicted_x": 15.75750400651839,
+          "absolute_error": 2.2424959934816098
+        },
+        {
+          "a": -1,
+          "b": -14,
+          "c": 3,
+          "exact_x": -17.0,
+          "predicted_x": -14.783644718890368,
+          "absolute_error": 2.2163552811096316
+        }
+      ]
+    },
+    "test_ood": {
+      "count": 1000,
+      "mae": 256.33617200342945,
+      "rmse": 298.9581582363684,
+      "accuracy": {
+        "0.01": 0.0,
+        "0.1": 0.0,
+        "0.5": 0.0,
+        "1.0": 0.0
+      },
+      "algebraic_baseline": {
+        "count": 1000,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "accuracy": {
+          "0.01": 1.0,
+          "0.1": 1.0,
+          "0.5": 1.0,
+          "1.0": 1.0
+        }
+      },
+      "data_sha256": "f8abf9b408ce54ae6aed9a20c64a59aa4026cd82f45b83baa9cf59a6d612eb42",
+      "failure_examples": [
+        {
+          "a": -30,
+          "b": -90,
+          "c": -2970,
+          "exact_x": 96.0,
+          "predicted_x": -518.5076486048949,
+          "absolute_error": 614.5076486048949
+        },
+        {
+          "a": -29,
+          "b": -85,
+          "c": -2956,
+          "exact_x": 99.0,
+          "predicted_x": -513.3539235951478,
+          "absolute_error": 612.3539235951478
+        },
+        {
+          "a": -29,
+          "b": -99,
+          "c": -2912,
+          "exact_x": 97.0,
+          "predicted_x": -510.4174254117952,
+          "absolute_error": 607.4174254117952
+        },
+        {
+          "a": -29,
+          "b": -86,
+          "c": -2870,
+          "exact_x": 96.0,
+          "predicted_x": -501.05123238028415,
+          "absolute_error": 597.0512323802841
+        },
+        {
+          "a": -30,
+          "b": -57,
+          "c": -2907,
+          "exact_x": 95.0,
+          "predicted_x": -501.09756234145857,
+          "absolute_error": 596.0975623414586
+        },
+        {
+          "a": -29,
+          "b": -50,
+          "c": -2892,
+          "exact_x": 98.0,
+          "predicted_x": -495.29999222981814,
+          "absolute_error": 593.2999922298181
+        },
+        {
+          "a": -29,
+          "b": -63,
+          "c": -2847,
+          "exact_x": 96.0,
+          "predicted_x": -491.96859684947407,
+          "absolute_error": 587.9685968494741
+        },
+        {
+          "a": -30,
+          "b": -75,
+          "c": -2835,
+          "exact_x": 92.0,
+          "predicted_x": -495.0702755991841,
+          "absolute_error": 587.070275599184
+        },
+        {
+          "a": -30,
+          "b": -54,
+          "c": -2844,
+          "exact_x": 93.0,
+          "predicted_x": -491.1559132250662,
+          "absolute_error": 584.1559132250661
+        },
+        {
+          "a": -30,
+          "b": 73,
+          "c": -2897,
+          "exact_x": 99.0,
+          "predicted_x": -479.0500290201672,
+          "absolute_error": 578.0500290201671
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "One seed, one checkpoint, 1000 examples per split; not evidence of general mathematical reasoning.",
+    "OOD shifts coefficient and solution magnitudes together, so their individual effects are not isolated.",
+    "Accuracy uses absolute tolerances, not symbolic correctness; no rounding is applied.",
+    "Test results are final evaluation only; subsequent model selection needs fresh holdout data."
+  ]
+}
