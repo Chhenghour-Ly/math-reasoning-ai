@@ -1,2 +1,2 @@
-# UI dependency only; existing NumPy models and environment are reused.
+-r requirements.txt
 streamlit==1.66.1

@@ -1,4 +1,4 @@
-"""Run: python3 -B -m unittest discover -s 02-math-ai/ai/v1_learning -v"""
+"""Run: python3 -B -m unittest discover -s ai/v1_learning -v"""
 
 import math
 import unittest

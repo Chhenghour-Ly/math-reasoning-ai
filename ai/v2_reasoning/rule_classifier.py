@@ -25,7 +25,7 @@ from train import fit
 from solver import Equation, Operation, Step, solve
 
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 RULES = ("SUBTRACT_CONSTANT", "DIVIDE_COEFFICIENT", "STOP")
 SPLITS = {"train": (1200, 201), "validation": (300, 202),
           "test_id": (300, 203), "test_combined": (600, 204)}

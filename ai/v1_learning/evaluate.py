@@ -19,7 +19,7 @@ from dataset import DEFAULT_DIRECTORY
 from network import Network
 
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 TOLERANCES = (0.01, 0.1, 0.5, 1.0)
 
 

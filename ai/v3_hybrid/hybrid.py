@@ -22,7 +22,7 @@ from typing import Callable
 import numpy as np
 
 AI = Path(__file__).resolve().parents[1]
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(AI / "v2_reasoning"))
 sys.path.insert(0, str(AI / "v1_learning"))
 from network import Network

@@ -19,7 +19,7 @@ import time
 import numpy as np
 
 AI = Path(__file__).resolve().parent
-ROOT = AI.parents[1]
+ROOT = AI.parent
 for folder in ("v1_learning", "v2_reasoning", "v3_hybrid"):
     sys.path.insert(0, str(AI / folder))
 from evaluate import Metrics, load_checkpoint, metrics, predict

@@ -51,7 +51,7 @@ V1's target is standardized: its selected original-unit train/validation MSE is 
 
 The saved environment is Python 3.12.16, NumPy 2.5.4 on macOS ARM64; Matplotlib 3.11.2 renders figures. Single-thread settings are `OPENBLAS_NUM_THREADS=1`, `VECLIB_MAXIMUM_THREADS=1`, and `OMP_NUM_THREADS=1`. Timings use `perf_counter`; model loading is excluded. Three warm timing repeats alternate method order. These are repeated measurements of the same trained model, not three independent learning runs. Exact wall times and floating-point results need not be identical on another machine.
 
-From the project root, follow [README setup and commands](../README.md). Frozen reproduction uses `02-math-ai/ai/benchmark_versions.py`, which creates a new experiment directory and records hashes of its saved inputs. Dataset generators refuse to overwrite existing data. The full test commands run each non-package learning directory explicitly; root unittest discovery alone is insufficient.
+From the project root, follow [README setup and commands](../README.md). Frozen reproduction uses `ai/benchmark_versions.py`, which creates a new experiment directory and records hashes of its saved inputs. Dataset generators refuse to overwrite existing data. The full test commands run each non-package learning directory explicitly; root unittest discovery alone is insufficient.
 
 ## Actual results
 
@@ -111,7 +111,7 @@ Combined runtimes cover 600 equations; numerical OOD runtimes cover 1000, so the
 - [Unified comparison](../experiments/scientific_comparison_1793747694443687000/results.json), [numerical predictions](../experiments/scientific_comparison_1793747694443687000/numerical_predictions.csv), [symbolic timing trials](../experiments/scientific_comparison_1793747694443687000/symbolic_trials.csv), and [trace/failure records](../experiments/scientific_comparison_1793747694443687000/traces_and_failures.json).
 - Checkpoints: [V1](../models/v1_linear_20261103T225213Z_405274000/best_model.npz) and [V2 reused by V3](../models/v2_rules_1793746727636482000/best_model.npz).
 
-Finalization on November 3, 2026 passed **56 AI unit tests**: 2 comparison, 33 V1, 14 V2, and 7 V3. **Pyright 1.1.414, standard mode, analyzed all 19 AI Python files with zero errors and zero warnings**, using Pylance's installed standard-library type stubs. The root `pyrightconfig.json` records the analysis scope and import paths. The preserved Karpathy lesson script is not a unit test and was not edited or used as a research validation criterion.
+Finalization on November 3, 2026 passed **56 AI unit tests**: 2 comparison, 33 V1, 14 V2, and 7 V3. **Pyright 1.1.414, standard mode, analyzed all 19 AI Python files with zero errors and zero warnings**, using Pylance's installed standard-library type stubs. The root `pyrightconfig.json` records the analysis scope and import paths.
 
 Frozen-checkpoint audits reproduced V1's ID/OOD MAE, RMSE, and tolerance accuracies; V2's rule/completion rates on the 900 structural tests; and BFS/V3 exact verified completion and average explored states on those structural tests. The 1000 numerical-OOD symbolic cases also reproduced saved V2/deterministic/BFS/V3 completion, verification, and state metrics at every saved search budget. Saved source hashes, CSV row widths, all nine historical JSON artifacts, and all three figures validated. All **26 saved dataset/model/experiment files** remained byte-for-byte unchanged by SHA-256 comparison. Runtime was not required to reproduce bit-for-bit.
 
@@ -122,6 +122,8 @@ Type fixes specify heterogeneous metric/rollout schemas, initialize gradient arr
 Both saved networks were trained previously; this audit did not retrain. All **61 current AI unit tests passed** (7 top-level including the UI, 33 V1, 14 V2, 7 V3). Streamlit emitted expected bare-mode context warnings. Pyright could not run in the current environment because the module is absent; the November 3 type-check result above is historical, not a newly verified result.
 
 The [new frozen comparison](../experiments/scientific_comparison_1794272933267176000/results.json) reproduced every saved non-timing numerical/symbolic metric, including all completion, verification, failure, rule-accuracy, and state-budget outcomes. Timings were measured again and are not expected to match historical values. Original tracked datasets, checkpoints, and experiment artifacts were preserved byte-for-byte. This remains a descriptive re-evaluation of reused test sets, not independent replication or new evidence of generalization.
+
+The subsequent repository cleanup moved implementation and tests to `ai/` and updated root-relative artifact paths without changing the model algorithms. All 61 tests, integer/rational CLI examples, the three documented frozen evaluation commands, and dependency consistency checks passed. The full comparison reproduced every non-timing metric; original datasets, checkpoints, and experiment records remained byte-for-byte unchanged. Duplicate cleanup validation outputs were archived locally rather than added to the benchmark record. Pyright remains unavailable in the current environment.
 
 ## Interpretation, limitations, and outstanding issues
 

@@ -36,3 +36,6 @@ credentials.json
 client_secret*.json
 .vscode/
 .idea/
+
+# Keep local agent instructions out of publication
+AGENTS.md

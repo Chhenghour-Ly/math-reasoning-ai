@@ -21,7 +21,7 @@ SPLITS = {
     "test_id": (1000, 103),
     "test_ood": (1000, 104),
 }
-DEFAULT_DIRECTORY = Path(__file__).resolve().parents[3] / "data" / "linear_equations_v1"
+DEFAULT_DIRECTORY = Path(__file__).resolve().parents[2] / "data" / "linear_equations_v1"
 
 
 def generate_datasets():

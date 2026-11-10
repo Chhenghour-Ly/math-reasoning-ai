@@ -22,7 +22,7 @@ from dataset import DEFAULT_DIRECTORY
 from network import Network
 
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 CONFIG = dict(architecture=[3, 32, 32, 1], model_seed=42, shuffle_seed=43,
               learning_rate=0.01, batch_size=128, max_epochs=1000,
               patience=100, min_delta=1e-7)
