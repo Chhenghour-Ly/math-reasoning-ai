@@ -1,0 +1,7 @@
+# The experiment manifests include source hashes; use LF on every platform.
+*.py text eol=lf
+
+# Dataset, checkpoint and result hashes refer to the original bytes on disk.
+data/** -text
+models/** -text
+experiments/** -text

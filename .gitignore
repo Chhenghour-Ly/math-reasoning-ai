@@ -29,6 +29,7 @@ dist/
 
 # Local credentials and editor settings
 .aws/
+.streamlit/secrets.toml
 .ssh/
 .netrc
 .pypirc
@@ -39,3 +40,5 @@ client_secret*.json
 
 # Keep local agent instructions out of publication
 AGENTS.md
+.agents/
+.codex/
