@@ -1,0 +1,182 @@
+[
+  {
+    "seed": 7011,
+    "rule": "shift",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7011,
+    "rule": "scale",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7011,
+    "rule": "power",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7011,
+    "rule": "sqrt",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7011,
+    "rule": "factor",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7011,
+    "rule": "substitute",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7011,
+    "rule": "restore",
+    "n": 64,
+    "correct": 12
+  },
+  {
+    "seed": 7011,
+    "rule": "distribute",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7011,
+    "rule": "zero_product",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7011,
+    "rule": "collect",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7031,
+    "rule": "shift",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7031,
+    "rule": "scale",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7031,
+    "rule": "power",
+    "n": 64,
+    "correct": 37
+  },
+  {
+    "seed": 7031,
+    "rule": "sqrt",
+    "n": 64,
+    "correct": 50
+  },
+  {
+    "seed": 7031,
+    "rule": "factor",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7031,
+    "rule": "substitute",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7031,
+    "rule": "restore",
+    "n": 64,
+    "correct": 4
+  },
+  {
+    "seed": 7031,
+    "rule": "distribute",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7031,
+    "rule": "zero_product",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7031,
+    "rule": "collect",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7051,
+    "rule": "shift",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7051,
+    "rule": "scale",
+    "n": 64,
+    "correct": 0
+  },
+  {
+    "seed": 7051,
+    "rule": "power",
+    "n": 64,
+    "correct": 63
+  },
+  {
+    "seed": 7051,
+    "rule": "sqrt",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7051,
+    "rule": "factor",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7051,
+    "rule": "substitute",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7051,
+    "rule": "restore",
+    "n": 64,
+    "correct": 40
+  },
+  {
+    "seed": 7051,
+    "rule": "distribute",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7051,
+    "rule": "zero_product",
+    "n": 64,
+    "correct": 64
+  },
+  {
+    "seed": 7051,
+    "rule": "collect",
+    "n": 64,
+    "correct": 64
+  }
+]

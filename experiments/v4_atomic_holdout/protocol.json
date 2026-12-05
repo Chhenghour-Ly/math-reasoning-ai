@@ -1,0 +1,37 @@
+{
+  "seed": 18503,
+  "per_skill": 64,
+  "source_sha256": "98c07326aaeac18a261ef5c5a03ee9bf11e55a13eb3e4c8cbd0fcdeb0bdd31d8",
+  "base_config_sha256": "2b2c0f2e37c8fcc71d605b570db8b1cdb5183069803d20b1ffbc1b2a19095f46",
+  "model_hashes": {
+    "seed7011.json": "04fcce6807b9855913ab2337b3c22ddbce017af432e7dd8b7fb9f0301d84ef13",
+    "seed7011.npz": "885e24a8ee6988b2504d844a2f8846220e22589bffa913800213f3727ecfcb0f",
+    "seed7031.json": "ac598acdea807f0a08e6671f4859a99870f38a424afa06fbac49d4ad79d38760",
+    "seed7031.npz": "f0a67604d85cc61881cd10844b820564717329e516a5ba6c37e4b9643847c7b5",
+    "seed7051.json": "e17e50c566015e4449351fc1a66eaf48916d44ba31bc0ff4d02aef079e82765b",
+    "seed7051.npz": "fdd37ecefd6df97f13559be8105df52ab11565b5cdf2a3b3bb7f30d0d2eea414"
+  },
+  "data_hashes": {
+    "collect.json": "a84062ecedd9e90cd6fcd4602128b3daa6bc4d04ea0960a3eaf1803a96634cac",
+    "distribute.json": "a054c91cc941f6b8d92381a6f6f847166f25a90e02aa3b6aa4e46f49791b8793",
+    "factor.json": "a79c0833cbb6e05ff64c46f3812509881d41f0838366bf287e616113e9a45d9a",
+    "power.json": "2458b5c298583e46532db53dbdf4afd7cc3214ed52f914cd332b5d870bb032b5",
+    "restore.json": "805d48765f26837f14947d2bcb28b168dcf4008b28f55c121390c915e33dccf7",
+    "scale.json": "993fc5e68c20c5b5026e70014a41490889b443faeb00e52a835502225e1f536c",
+    "shift.json": "5380191cda8013256f0ddf4e403523dfcb6c3b39e6facbe00a33dcd07790bdb3",
+    "sqrt.json": "c93ab5879e0df477e4b06d6b7e5e3dec6c727a77165176b184b26e42960a677f",
+    "substitute.json": "03af830065ce75c325da1e2b5f1e239566f5b240eb4341866b5e51c72d14e556",
+    "zero_product.json": "f618125846fa389c83cbe9b3cb17b7b5aa2bc67490c5cfb8b15ecb01d73a249d"
+  },
+  "training_feature_matches": {
+    "train": 1920,
+    "validation": 479,
+    "skill_test": 638,
+    "level1": 0,
+    "level2": 0,
+    "level3": 0,
+    "level4": 0,
+    "level5": 0
+  },
+  "new_distinct_features": 292
+}
