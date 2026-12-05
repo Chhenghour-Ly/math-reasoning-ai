@@ -1,0 +1,31 @@
+{
+  "atoms": {
+    "train": 24,
+    "validation": 8,
+    "skill_test": 8
+  },
+  "split_seeds": {
+    "train": 400,
+    "validation": 401,
+    "skill_test": 402
+  },
+  "target_seed": 1200,
+  "per_regime": 6,
+  "model_seeds": [
+    501
+  ],
+  "hidden": 32,
+  "fit": {
+    "max_epochs": 100,
+    "batch_size": 64,
+    "learning_rate": 0.05,
+    "patience": 40,
+    "min_delta": 1e-07
+  },
+  "budgets": [
+    5,
+    16,
+    48
+  ],
+  "max_depth": 24
+}

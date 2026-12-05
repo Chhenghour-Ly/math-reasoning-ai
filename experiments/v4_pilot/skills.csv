@@ -1,0 +1,11 @@
+seed,rule,n,correct
+501,shift,8,8
+501,scale,8,8
+501,power,8,8
+501,sqrt,8,8
+501,factor,8,8
+501,substitute,8,8
+501,restore,8,8
+501,distribute,8,8
+501,zero_product,8,8
+501,collect,8,8

@@ -1,0 +1,28 @@
+{
+  "config": "5746ff58bfc8916269785f4bc606e855db04097715e9629a5a8f676d549feb02",
+  "models": {
+    "seed501.json": "304e75c9271c76678123c09b9c3fbe2bf0eee1cc1b2db2cd2f734b94d7ed701e",
+    "seed501.npz": "4e6f0df65c29789994e6f6e0ec622b2294d7e5a6c96d2fdea1d17e6d8696663d"
+  },
+  "source": {
+    "ai/v4_composition/algebra.py": "8dee2b4024f5d82f74b03cfbfd13eec795ed11e1702bd5282dc8c4fd8d0ebb8c",
+    "ai/v4_composition/data.py": "f477993b8c427579f3d3cf1c97b5e14693939d490a17e892de8c883050ec20ca",
+    "ai/v4_composition/experiment.py": "c2b6d89d2c59bae41b7647c5477034e774d59443e40b0861db3446ed4014c8f2",
+    "ai/v4_composition/figures.py": "a93809aa7658df989bb775f544fedda1a11f7cd291bd80796f1b36e749f6b1ce",
+    "ai/v4_composition/learning.py": "651de0a59315faa97b3760473da1da1ca0391bd99d191969621625b03f9ac18c",
+    "ai/v4_composition/oracle.py": "c47c9ce4021112a89348dc3814e0242db7a6fcba4f6c1c66600a10cf3c72cfd1",
+    "ai/v4_composition/search.py": "0e3a4517d6e9a22168f66626d2121b0cc89061a4382b053526cf4ae46a708ef5",
+    "ai/v4_composition/test_v4.py": "9d162271201b10a3fa08400e3e032c3239e77fe2eeecebeab16f1c4c4acab761",
+    "ai/v1_learning/network.py": "7de69f8da072d4dc1c82b02453314f9d71527dfe472a78165cf45ad8617a60d3",
+    "ai/v1_learning/train.py": "cb3f3c55dbfc34cba08c7611fbd4440fa6412fc8643ffdcdbf945693719a9f4e"
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "pilot_target_hashes": {}
+}

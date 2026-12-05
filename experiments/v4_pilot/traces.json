@@ -1,0 +1,1506 @@
+{
+  "L1/D/solved": {
+    "level": 1,
+    "index": 0,
+    "equation": "16x+22=-2",
+    "system": "D",
+    "seed": 0,
+    "budget": 5,
+    "status": "solved",
+    "answer": [
+      "-3/2"
+    ],
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "16x=-24"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "x=-3/2"
+        ]
+      }
+    ],
+    "last": [
+      "x=-3/2"
+    ]
+  },
+  "L1/B/solved": {
+    "level": 1,
+    "index": 0,
+    "equation": "16x+22=-2",
+    "system": "B",
+    "seed": 0,
+    "budget": 5,
+    "status": "solved",
+    "answer": [
+      "-3/2"
+    ],
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "16x=-24"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "x=-3/2"
+        ]
+      }
+    ],
+    "last": [
+      "x=-3/2"
+    ]
+  },
+  "L1/A/invalid_or_repeated_action": {
+    "level": 1,
+    "index": 0,
+    "equation": "16x+22=-2",
+    "system": "A",
+    "seed": 501,
+    "budget": 5,
+    "status": "invalid_or_repeated_action",
+    "answer": null,
+    "path": [],
+    "last": [
+      "16x+22=-2"
+    ]
+  },
+  "L1/C/solved": {
+    "level": 1,
+    "index": 0,
+    "equation": "16x+22=-2",
+    "system": "C",
+    "seed": 501,
+    "budget": 5,
+    "status": "solved",
+    "answer": [
+      "-3/2"
+    ],
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "16x=-24"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "x=-3/2"
+        ]
+      }
+    ],
+    "last": [
+      "x=-3/2"
+    ]
+  },
+  "L2/A/invalid_or_repeated_action": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "A",
+    "seed": 501,
+    "budget": 5,
+    "status": "invalid_or_repeated_action",
+    "answer": null,
+    "path": [],
+    "last": [
+      "2x^2-78x+756=0"
+    ]
+  },
+  "L2/D/state_budget": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "2x^2-78x=-756"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(2x-78)=-756"
+        ]
+      }
+    ],
+    "last": [
+      "(x)(2x-78)=-756"
+    ]
+  },
+  "L2/D/solved": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 16,
+    "status": "solved",
+    "answer": [
+      "18",
+      "21"
+    ],
+    "path": [
+      {
+        "rule": "scale",
+        "branches": [
+          "x^2-39x+378=0"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(x-18)(x-21)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x-18=0",
+          "x-21=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=18",
+          "x-21=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=18",
+          "x=21"
+        ]
+      }
+    ],
+    "last": [
+      "x=18",
+      "x=21"
+    ]
+  },
+  "L2/C/state_budget": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "2x^2-78x=-756"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(2x-78)=-756"
+        ]
+      }
+    ],
+    "last": [
+      "(x)(2x-78)=-756"
+    ]
+  },
+  "L2/C/solved": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 16,
+    "status": "solved",
+    "answer": [
+      "18",
+      "21"
+    ],
+    "path": [
+      {
+        "rule": "scale",
+        "branches": [
+          "x^2-39x+378=0"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(x-18)(x-21)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x-18=0",
+          "x-21=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=18",
+          "x-21=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=18",
+          "x=21"
+        ]
+      }
+    ],
+    "last": [
+      "x=18",
+      "x=21"
+    ]
+  },
+  "L2/B/state_budget": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "2x^2-78x=-756"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(2x-78)=-756"
+        ]
+      }
+    ],
+    "last": [
+      "(x)(2x-78)=-756"
+    ]
+  },
+  "L2/B/solved": {
+    "level": 2,
+    "index": 0,
+    "equation": "2x^2-78x+756=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 16,
+    "status": "solved",
+    "answer": [
+      "18",
+      "21"
+    ],
+    "path": [
+      {
+        "rule": "scale",
+        "branches": [
+          "x^2-39x+378=0"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(x-18)(x-21)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x-18=0",
+          "x-21=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=18",
+          "x-21=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=18",
+          "x=21"
+        ]
+      }
+    ],
+    "last": [
+      "x=18",
+      "x=21"
+    ]
+  },
+  "L3/D/solved": {
+    "level": 3,
+    "index": 0,
+    "equation": "x^3-256x=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 5,
+    "status": "solved",
+    "answer": [
+      "-16",
+      "0",
+      "16"
+    ],
+    "path": [
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(x^2-256)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x^2-256=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=0",
+          "x^2=256"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=0",
+          "x=-16",
+          "x=16"
+        ]
+      }
+    ],
+    "last": [
+      "x=0",
+      "x=-16",
+      "x=16"
+    ]
+  },
+  "L3/A/invalid_or_repeated_action": {
+    "level": 3,
+    "index": 0,
+    "equation": "x^3-256x=0",
+    "system": "A",
+    "seed": 501,
+    "budget": 5,
+    "status": "invalid_or_repeated_action",
+    "answer": null,
+    "path": [],
+    "last": [
+      "x^3-256x=0"
+    ]
+  },
+  "L3/B/solved": {
+    "level": 3,
+    "index": 0,
+    "equation": "x^3-256x=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 5,
+    "status": "solved",
+    "answer": [
+      "-16",
+      "0",
+      "16"
+    ],
+    "path": [
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(x^2-256)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x^2-256=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=0",
+          "x^2=256"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=0",
+          "x=-16",
+          "x=16"
+        ]
+      }
+    ],
+    "last": [
+      "x=0",
+      "x=-16",
+      "x=16"
+    ]
+  },
+  "L3/C/solved": {
+    "level": 3,
+    "index": 0,
+    "equation": "x^3-256x=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 5,
+    "status": "solved",
+    "answer": [
+      "-16",
+      "0",
+      "16"
+    ],
+    "path": [
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(x^2-256)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x^2-256=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=0",
+          "x^2=256"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=0",
+          "x=-16",
+          "x=16"
+        ]
+      }
+    ],
+    "last": [
+      "x=0",
+      "x=-16",
+      "x=16"
+    ]
+  },
+  "L3/D/state_budget": {
+    "level": 3,
+    "index": 1,
+    "equation": "x^3+13x^2+12x=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(x^2+13x+12)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x^2+13x+12=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=0",
+          "x^2+13x=-12"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "x=0",
+          "(x)(x+13)=-12"
+        ]
+      }
+    ],
+    "last": [
+      "x=0",
+      "(x)(x+13)=-12"
+    ]
+  },
+  "L3/B/state_budget": {
+    "level": 3,
+    "index": 1,
+    "equation": "x^3+13x^2+12x=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(x^2+13x+12)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x^2+13x+12=0"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "x=0",
+          "x^2+13x=-12"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "x=0",
+          "(x)(x+13)=-12"
+        ]
+      }
+    ],
+    "last": [
+      "x=0",
+      "(x)(x+13)=-12"
+    ]
+  },
+  "L3/C/state_budget": {
+    "level": 3,
+    "index": 1,
+    "equation": "x^3+13x^2+12x=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "factor",
+        "branches": [
+          "(x)(x^2+13x+12)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x^2+13x+12=0"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "x=0",
+          "(x+1)(x+12)=0"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "x=0",
+          "x+1=0",
+          "x+12=0"
+        ]
+      }
+    ],
+    "last": [
+      "x=0",
+      "x+1=0",
+      "x+12=0"
+    ]
+  },
+  "L4/C/state_budget": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "-3t^2+39t+144=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "-3t^2+39t=-144 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "t^2-13t=48 [t=x^2]"
+        ]
+      }
+    ],
+    "last": [
+      "t^2-13t=48 [t=x^2]"
+    ]
+  },
+  "L4/C/solved": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 48,
+    "status": "solved",
+    "answer": [
+      "-4",
+      "4"
+    ],
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "-3t^2+39t+144=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "t^2-13t-48=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t+3)(t-16)=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "t+3=0 [t=x^2]",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=-3 [t=x^2]",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)=-3",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^2=-3",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=16 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)=16"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^2=16"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=-4",
+          "x=4"
+        ]
+      }
+    ],
+    "last": [
+      "x=-4",
+      "x=4"
+    ]
+  },
+  "L4/D/state_budget": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "-3x^4+39x^2=-144"
+        ]
+      },
+      {
+        "rule": "substitute",
+        "branches": [
+          "-3t^2+39t=-144 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "t^2-13t=48 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t)(t-13)=48 [t=x^2]"
+        ]
+      }
+    ],
+    "last": [
+      "(t)(t-13)=48 [t=x^2]"
+    ]
+  },
+  "L4/D/solved": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 48,
+    "status": "solved",
+    "answer": [
+      "-4",
+      "4"
+    ],
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "-3x^4+39x^2=-144"
+        ]
+      },
+      {
+        "rule": "substitute",
+        "branches": [
+          "-3t^2+39t=-144 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "t^2-13t=48 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "collect",
+        "branches": [
+          "t^2-13t-48=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t+3)(t-16)=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "t+3=0 [t=x^2]",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=-3 [t=x^2]",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)=-3",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^2=-3",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=16 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)=16"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^2=16"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=-4",
+          "x=4"
+        ]
+      }
+    ],
+    "last": [
+      "x=-4",
+      "x=4"
+    ]
+  },
+  "L4/A/invalid_or_repeated_action": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "A",
+    "seed": 501,
+    "budget": 5,
+    "status": "invalid_or_repeated_action",
+    "answer": null,
+    "path": [],
+    "last": [
+      "-3x^4+39x^2+144=0"
+    ]
+  },
+  "L4/B/state_budget": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "-3x^4+39x^2=-144"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "x^4-13x^2=48"
+        ]
+      },
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^2-13t=48 [t=x^2]"
+        ]
+      }
+    ],
+    "last": [
+      "t^2-13t=48 [t=x^2]"
+    ]
+  },
+  "L4/B/solved": {
+    "level": 4,
+    "index": 0,
+    "equation": "-3x^4+39x^2+144=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 48,
+    "status": "solved",
+    "answer": [
+      "-4",
+      "4"
+    ],
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "-3x^4+39x^2=-144"
+        ]
+      },
+      {
+        "rule": "scale",
+        "branches": [
+          "x^4-13x^2=48"
+        ]
+      },
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^2-13t=48 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "collect",
+        "branches": [
+          "t^2-13t-48=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t+3)(t-16)=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "t+3=0 [t=x^2]",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=-3 [t=x^2]",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)=-3",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^2=-3",
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "t-16=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=16 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)=16"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^2=16"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=-4",
+          "x=4"
+        ]
+      }
+    ],
+    "last": [
+      "x=-4",
+      "x=4"
+    ]
+  },
+  "L5/C/state_budget": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^4-2t^2-323=0 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t^4-2t^2=323 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^2)^4-2(x^2)^2=323"
+        ]
+      }
+    ],
+    "last": [
+      "(x^2)^4-2(x^2)^2=323"
+    ]
+  },
+  "L5/C/solved": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "C",
+    "seed": 501,
+    "budget": 48,
+    "status": "solved",
+    "answer": [
+      "-root[4](19)",
+      "root[4](19)"
+    ],
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^2-2t-323=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t+17)(t-19)=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "t+17=0 [t=x^4]",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=-17 [t=x^4]",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)=-17",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^4=-17",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=19 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)=19"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^4=19"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x^2=-root[2](19)",
+          "x^2=root[2](19)"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x^2=root[2](19)"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=-root[4](19)",
+          "x=root[4](19)"
+        ]
+      }
+    ],
+    "last": [
+      "x=-root[4](19)",
+      "x=root[4](19)"
+    ]
+  },
+  "L5/A/invalid_or_repeated_action": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "A",
+    "seed": 501,
+    "budget": 5,
+    "status": "invalid_or_repeated_action",
+    "answer": null,
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^4-2t^2-323=0 [t=x^2]"
+        ]
+      }
+    ],
+    "last": [
+      "t^4-2t^2-323=0 [t=x^2]"
+    ]
+  },
+  "L5/D/state_budget": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^2-2t-323=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t^2-2t=323 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)^2-2(x^4)=323"
+        ]
+      }
+    ],
+    "last": [
+      "(x^4)^2-2(x^4)=323"
+    ]
+  },
+  "L5/D/solved": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "D",
+    "seed": 0,
+    "budget": 48,
+    "status": "solved",
+    "answer": [
+      "-root[4](19)",
+      "root[4](19)"
+    ],
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^2-2t-323=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t+17)(t-19)=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "t+17=0 [t=x^4]",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=-17 [t=x^4]",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)=-17",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^4=-17",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=19 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)=19"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^4=19"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x^2=-root[2](19)",
+          "x^2=root[2](19)"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x^2=root[2](19)"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=-root[4](19)",
+          "x=root[4](19)"
+        ]
+      }
+    ],
+    "last": [
+      "x=-root[4](19)",
+      "x=root[4](19)"
+    ]
+  },
+  "L5/B/state_budget": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 5,
+    "status": "state_budget",
+    "answer": null,
+    "path": [
+      {
+        "rule": "shift",
+        "branches": [
+          "x^8-2x^4=323"
+        ]
+      },
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^4-2t^2=323 [t=x^2]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t^2)(t^2-2)=323 [t=x^2]"
+        ]
+      }
+    ],
+    "last": [
+      "(t^2)(t^2-2)=323 [t=x^2]"
+    ]
+  },
+  "L5/B/solved": {
+    "level": 5,
+    "index": 0,
+    "equation": "x^8-2x^4-323=0",
+    "system": "B",
+    "seed": 0,
+    "budget": 48,
+    "status": "solved",
+    "answer": [
+      "-root[4](19)",
+      "root[4](19)"
+    ],
+    "path": [
+      {
+        "rule": "substitute",
+        "branches": [
+          "t^2-2t-323=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "factor",
+        "branches": [
+          "(t+17)(t-19)=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "zero_product",
+        "branches": [
+          "t+17=0 [t=x^4]",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=-17 [t=x^4]",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)=-17",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^4=-17",
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "t-19=0 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "shift",
+        "branches": [
+          "t=19 [t=x^4]"
+        ]
+      },
+      {
+        "rule": "restore",
+        "branches": [
+          "(x^4)=19"
+        ]
+      },
+      {
+        "rule": "power",
+        "branches": [
+          "x^4=19"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x^2=-root[2](19)",
+          "x^2=root[2](19)"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x^2=root[2](19)"
+        ]
+      },
+      {
+        "rule": "sqrt",
+        "branches": [
+          "x=-root[4](19)",
+          "x=root[4](19)"
+        ]
+      }
+    ],
+    "last": [
+      "x=-root[4](19)",
+      "x=root[4](19)"
+    ]
+  }
+}
