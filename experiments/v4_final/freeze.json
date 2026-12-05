@@ -1,0 +1,40 @@
+{
+  "config": "2b2c0f2e37c8fcc71d605b570db8b1cdb5183069803d20b1ffbc1b2a19095f46",
+  "models": {
+    "seed7011.json": "04fcce6807b9855913ab2337b3c22ddbce017af432e7dd8b7fb9f0301d84ef13",
+    "seed7011.npz": "885e24a8ee6988b2504d844a2f8846220e22589bffa913800213f3727ecfcb0f",
+    "seed7031.json": "ac598acdea807f0a08e6671f4859a99870f38a424afa06fbac49d4ad79d38760",
+    "seed7031.npz": "f0a67604d85cc61881cd10844b820564717329e516a5ba6c37e4b9643847c7b5",
+    "seed7051.json": "e17e50c566015e4449351fc1a66eaf48916d44ba31bc0ff4d02aef079e82765b",
+    "seed7051.npz": "fdd37ecefd6df97f13559be8105df52ab11565b5cdf2a3b3bb7f30d0d2eea414"
+  },
+  "source": {
+    "ai/v4_composition/algebra.py": "8dee2b4024f5d82f74b03cfbfd13eec795ed11e1702bd5282dc8c4fd8d0ebb8c",
+    "ai/v4_composition/data.py": "f477993b8c427579f3d3cf1c97b5e14693939d490a17e892de8c883050ec20ca",
+    "ai/v4_composition/evaluate.py": "993c1eec9b307c604323f4f2aa2d06c2e05c7053b97665f0ebcd2480ce665344",
+    "ai/v4_composition/experiment.py": "1f4903c172887c9b19e8851eb12d9e03e5ac20c7f06523286b8d75cf9ddefa2c",
+    "ai/v4_composition/figures.py": "a93809aa7658df989bb775f544fedda1a11f7cd291bd80796f1b36e749f6b1ce",
+    "ai/v4_composition/learning.py": "651de0a59315faa97b3760473da1da1ca0391bd99d191969621625b03f9ac18c",
+    "ai/v4_composition/oracle.py": "c47c9ce4021112a89348dc3814e0242db7a6fcba4f6c1c66600a10cf3c72cfd1",
+    "ai/v4_composition/search.py": "0e3a4517d6e9a22168f66626d2121b0cc89061a4382b053526cf4ae46a708ef5",
+    "ai/v4_composition/test_v4.py": "9d162271201b10a3fa08400e3e032c3239e77fe2eeecebeab16f1c4c4acab761",
+    "ai/v4_composition/train.py": "542f00a0f36a5732744bc409966b2389ab8a90a84c659a8e55a527d3e9a9b193",
+    "ai/v1_learning/network.py": "7de69f8da072d4dc1c82b02453314f9d71527dfe472a78165cf45ad8617a60d3",
+    "ai/v1_learning/train.py": "cb3f3c55dbfc34cba08c7611fbd4440fa6412fc8643ffdcdbf945693719a9f4e"
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "pilot_target_hashes": {
+    "level2.json": "88fc27f5dde43e646e040453d4ea674cdb8c44818038e04a1619bdc6dafba8d8",
+    "level3.json": "639481e92f23c07923ceba7faeab72db2e65675cddbf9cba1ee1db83c016219a",
+    "level4.json": "b4eacc5912496215f8fa43deddc0205596e329add4b0a255077eb3d7d2fac228",
+    "level5.json": "34fdb8600feb2e33d6f7bd372b005189aec57f93ee9b592d1cbe5b4accfe6aa5",
+    "level1.json": "183a9476f9896d8ce6a194d23dc4b1b16cd234001b111b144e1073e970ce1514"
+  }
+}

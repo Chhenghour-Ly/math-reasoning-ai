@@ -1,0 +1,13002 @@
+[
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -6
+      ],
+      "-2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        10
+      ],
+      "-2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        14
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        2
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        -6
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -8
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        -9
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        20
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        3,
+        5
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -7,
+        9
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -21
+      ],
+      "-7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        7
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        22
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        5
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -23
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        11
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -10
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        -4
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -7,
+        -16
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -9
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        2
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        24
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1,
+        -23
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        13
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        22
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        15
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        22
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        4
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -19
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        -4
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        21
+      ],
+      "4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        11
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        -17
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -14
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        15
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -16
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        12
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        -19
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        -11
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        13
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        13
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        -16
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        17
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        14
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        22
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -17
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -12
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        11
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        12
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -8
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -12
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        19
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        -8
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        3
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -2
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -6
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        8
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -19
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -5
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -15
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        5
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -17
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        10
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        -7
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        -2
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        18
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        19
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -7
+      ],
+      "4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -8
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        15
+      ],
+      "4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        6
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        -3
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        -8
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        8
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -5
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        -13
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -13
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        20
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        9
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        19
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        5
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        5
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        2
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -7
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        5
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        23
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        14
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -10
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        -17
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        22
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        -13
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        18
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        5
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        -19
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        18
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -23
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -3
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        -23
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        19
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        5
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -15
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        24
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -18
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        8
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        12
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        16
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -18
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        14
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        13
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        2
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -8
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        18
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        -14
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        -17
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        9
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        20
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -6
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        11
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        12
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -9
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -11
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        -8
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        5
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        10,
+        14
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -17
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        15
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -13
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -18
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -21
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        -19
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        -8
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        -13
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        23
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -7
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        -12
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1,
+        18
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        19
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        5
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        10
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -23
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        -24
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        -21
+      ],
+      "-11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        -24
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        11
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -19
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        -11
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        3,
+        -20
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        22
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        -5
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -12
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        15
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        18
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -19,
+        -10
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        13
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        -20
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        -13
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -19
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        16
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -13
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        14
+      ],
+      "4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        16
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        11
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -8
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        14
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        -19
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -16
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        10,
+        22
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        21
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        -24
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        19
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        7
+      ],
+      "-11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        22
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -22
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -7
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -9
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        3
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        -3
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        16
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -4
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        22
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -8
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -7
+      ],
+      "-7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -21
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        -23
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        -24
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        5
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        -21
+      ],
+      "-17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        11
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        22
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -16
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        23
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        8
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        9
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        -8
+      ],
+      "-17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        10
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        -13
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        16
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -12
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        13
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        8
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        17
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        18
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -17
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        10,
+        13
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -20
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -14
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -19
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        7
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        5
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -14
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        22
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -9
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -4
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -21
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        -17
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -6
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        17
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -19,
+        -11
+      ],
+      "-17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        12
+      ],
+      "-2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        -7
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        22
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        17
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -20
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -13
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -8
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        -13
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -13
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -19
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        3,
+        -9
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        24
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        16
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        21
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -2
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        19
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -13
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        2
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        19
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        20
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        3
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        10,
+        11
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -8
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        -15
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        4
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -10
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -7,
+        -18
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        22
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        24
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        7
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -13
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        21
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        -20
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        11
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -24
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        3
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        -14
+      ],
+      "-11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        -6
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        -12
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        3
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        7
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        19
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -13
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        15
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        -11
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        14
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        14
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -9
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        5
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        5
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        13
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        17
+      ],
+      "24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        19
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        3
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        20
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        19
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        17
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        24
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        -13
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        16
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        -11
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -9
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        20
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        -10
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        -24
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        -5
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -19,
+        18
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        23
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        16
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        8
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -23
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -14
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -7,
+        -16
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        9
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -13
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -12
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -13
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -6
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -8
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        5
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -10
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        16
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        22
+      ],
+      "-7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        13
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        -10
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        13
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        -13
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        -20
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        16
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -7
+      ],
+      "11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        3
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        11
+      ],
+      "-2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        -21
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        15
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        -3
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        -23
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        13
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        20
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        -10
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        13
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        2
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        -5
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        8
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -11
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -2,
+        19
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        -22
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        -22
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        22
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        9
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -7,
+        2
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        14
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -12
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        11
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        -21
+      ],
+      "-17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        4
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        7
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        13
+      ],
+      "-2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        12
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        3,
+        -10
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        11
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -19
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        11
+      ],
+      "-7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -7
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -2
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1,
+        2
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        2
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1,
+        -16
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        -15
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -21
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -11
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        22
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        17
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -19,
+        -15
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        18
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        7
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        16
+      ],
+      "-11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        7
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        3,
+        -9
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        22
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        19
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        -24
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -23
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        -18
+      ],
+      "-7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        -17
+      ],
+      "-2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        6
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        4
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        5
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        -11
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        22
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        -15
+      ],
+      "-17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        9
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        17
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -15
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        -11
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        -13
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        -22
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        -7
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        -23
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -17
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        -12
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        -10
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -16
+      ],
+      "-11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        -24
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -17
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -3
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -18
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        -9
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        10
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -15
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        -3
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        -13
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        -21
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        -11
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1,
+        13
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        16
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -9
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        -6
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        20
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -12
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        -16
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        -10
+      ],
+      "-14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        -23
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        12
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -19
+      ],
+      "-15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        -18
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        4
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        15,
+        18
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        -7
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        9
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -15
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        -19
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        19
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -2
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        17
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        19
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        17
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        4
+      ],
+      "2",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        21
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        23
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        11,
+        -17
+      ],
+      "-11",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        -23
+      ],
+      "-4",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        18
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -20
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        22
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        7
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -23,
+        2
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        21
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -18
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        7
+      ],
+      "-22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        11
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        -13
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        19
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        21
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -4
+      ],
+      "5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -22
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        -8
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        -6
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -2
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        17
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        7
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -24
+      ],
+      "15",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        23
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        -24
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        21
+      ],
+      "7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        7
+      ],
+      "-6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -7,
+        8
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -5
+      ],
+      "21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        -20
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        -17
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -19
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        20
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        19
+      ],
+      "-12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        23
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        22
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -16
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        10,
+        -17
+      ],
+      "8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        -8
+      ],
+      "-23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        17,
+        -21
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -19,
+        -20
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        2,
+        -23
+      ],
+      "-20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -9,
+        -21
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -23
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        7
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        3
+      ],
+      "23",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        13
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        10,
+        -23
+      ],
+      "-5",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -5
+      ],
+      "-18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        13,
+        4
+      ],
+      "-10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -3,
+        5
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        -7
+      ],
+      "14",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        13
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -23
+      ],
+      "-16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -3
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        19
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        12
+      ],
+      "22",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1,
+        -19
+      ],
+      "10",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -20
+      ],
+      "-1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        20
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        4
+      ],
+      "-19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        7
+      ],
+      "13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -10
+      ],
+      "19",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        6,
+        -18
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -5,
+        -13
+      ],
+      "6",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        -23
+      ],
+      "-8",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        -15
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        7,
+        -17
+      ],
+      "-3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        6
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        -20
+      ],
+      "-9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -15,
+        -17
+      ],
+      "1",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        5,
+        22
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        8
+      ],
+      "17",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        13
+      ],
+      "-21",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        -7
+      ],
+      "12",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        19
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -19
+      ],
+      "20",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        17
+      ],
+      "16",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        12,
+        -12
+      ],
+      "-13",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        -21
+      ],
+      "-7",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -10,
+        -7
+      ],
+      "3",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        -13
+      ],
+      "9",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -13,
+        24
+      ],
+      "18",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        -21
+      ],
+      "-24",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        94,
+        -90
+      ],
+      "75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        82
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        66
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        70,
+        -62
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -64
+      ],
+      "-68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        -67
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -86,
+        89
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        83,
+        -95
+      ],
+      "-68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        70,
+        79
+      ],
+      "-76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -83
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        60
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -61,
+        -68
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        -65
+      ],
+      "-70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        74,
+        75
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        89
+      ],
+      "84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        91
+      ],
+      "-70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        -77
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        65
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        87
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -83,
+        -84
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        -93
+      ],
+      "-77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        63
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -63,
+        84
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        86
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        85,
+        -86
+      ],
+      "-77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -71,
+        76
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        85
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        83
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        -74
+      ],
+      "-61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        92
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        92
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        -69
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        -91
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        -70
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        76
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        87
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        73
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        78
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        -89
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        72,
+        94
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        -79
+      ],
+      "-61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        61
+      ],
+      "-61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        72
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        89
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        82
+      ],
+      "-80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -65,
+        -85
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        61,
+        77
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        76,
+        -86
+      ],
+      "-95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -67
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        64
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        64
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -80
+      ],
+      "75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        -91
+      ],
+      "92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -61,
+        -77
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -71,
+        73
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        92
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        83,
+        93
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -67,
+        71
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        75,
+        95
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        64,
+        90
+      ],
+      "-73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        -73
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        89
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        -89
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        -90
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        -73
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        67
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        61
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        64,
+        67
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        61,
+        62
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        83,
+        -93
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -79,
+        -72
+      ],
+      "61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        -74
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -89,
+        73
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        -63
+      ],
+      "94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -76,
+        64
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        -83
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        77
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -62
+      ],
+      "-77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        92
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        -69
+      ],
+      "77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        78
+      ],
+      "82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        -83
+      ],
+      "-65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        64,
+        68
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        79
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        -84
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        -73
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        76
+      ],
+      "95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -92,
+        82
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        -85
+      ],
+      "-76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        92,
+        88
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        67
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        62
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        75
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        71
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        -88
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        -79
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        82
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -76,
+        66
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        81
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        83
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        66,
+        62
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        -75
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        92
+      ],
+      "-61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        66,
+        -86
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -68
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        66,
+        85
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        -67
+      ],
+      "76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        79
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        86
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        -75
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        61
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        66,
+        -91
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        92,
+        -78
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        67
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        70,
+        73
+      ],
+      "61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        -87
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -87
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        -79
+      ],
+      "-76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        -70
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        -81
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        -78
+      ],
+      "77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -94,
+        -86
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -83,
+        93
+      ],
+      "-79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -77,
+        61
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        -60
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        77
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        -68
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        60
+      ],
+      "-95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -64
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        71,
+        63
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        -66
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        78
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        -84
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        88
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        84,
+        73
+      ],
+      "86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        65
+      ],
+      "65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        75,
+        71
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        -91
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        68
+      ],
+      "-65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        66
+      ],
+      "-83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        -76
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        84,
+        93
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        -67
+      ],
+      "-95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -68
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        -77
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        76
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        91
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        91
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        86
+      ],
+      "-75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        91
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        -68
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        -85
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        -87
+      ],
+      "73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        70
+      ],
+      "-91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        78
+      ],
+      "-68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        72,
+        72
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        92
+      ],
+      "92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        -95
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        82
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        74,
+        87
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        84,
+        -82
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        61
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        87,
+        -83
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        74
+      ],
+      "-73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        76
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        88
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        83,
+        86
+      ],
+      "-90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -71,
+        64
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        -93
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        -80
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        -94
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        -86
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -63,
+        -68
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        87
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        70
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        74,
+        -66
+      ],
+      "61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        -73
+      ],
+      "92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        66,
+        84
+      ],
+      "77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        93
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        -93
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        88
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -65,
+        77
+      ],
+      "-81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        -94
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        68
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        88
+      ],
+      "-61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        77
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        72,
+        -68
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        89
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        79
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        -88
+      ],
+      "-84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        77
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        76
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -95
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        72,
+        84
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        -63
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        75,
+        85
+      ],
+      "-70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        -77
+      ],
+      "-83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        86
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -92,
+        71
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        -87
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -77,
+        76
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -94,
+        89
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        70,
+        -67
+      ],
+      "95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -74,
+        -74
+      ],
+      "-83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        -65
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        76,
+        82
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -77,
+        63
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        78
+      ],
+      "-81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        74
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        91,
+        -91
+      ],
+      "-76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -79,
+        92
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        94
+      ],
+      "73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        92,
+        -82
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -61,
+        65
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -92,
+        74
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        90
+      ],
+      "-61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        -83
+      ],
+      "-79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        73
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        -66
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        70,
+        70
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        -79
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        95
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        76
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -79,
+        91
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -89
+      ],
+      "86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        84
+      ],
+      "92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        -68
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        65
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        70
+      ],
+      "94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        61,
+        70
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        -84
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        -61
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        85
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        -78
+      ],
+      "-67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        -63
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        -92
+      ],
+      "-75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        -73
+      ],
+      "-76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        88
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -79,
+        61
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        74
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        -72
+      ],
+      "-65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        64
+      ],
+      "-91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        60
+      ],
+      "94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        66
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        81
+      ],
+      "-72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        73
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        72,
+        -73
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        61,
+        -95
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        87,
+        -74
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        79
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        67
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        74,
+        -86
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        -84
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        75
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        82
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        -73
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        74
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        94,
+        -81
+      ],
+      "61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        -94
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        -80
+      ],
+      "-84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        62
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        76
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        -77
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        -66
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        81
+      ],
+      "84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -74,
+        -95
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        -79
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        71
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        -78
+      ],
+      "75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        -70
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        79
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        77
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        -95
+      ],
+      "-95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        -75
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        83,
+        -86
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -94,
+        -68
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -73
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -61,
+        62
+      ],
+      "-68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        -95
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        85
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        74,
+        71
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -83,
+        71
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        65
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -95,
+        -71
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -76,
+        -66
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        71
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        87,
+        88
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -80
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        64,
+        94
+      ],
+      "-73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        75
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        -78
+      ],
+      "95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        89,
+        -71
+      ],
+      "-73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        72
+      ],
+      "-72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        74
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        86
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -85
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -61,
+        -72
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        -73
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        -86
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -63,
+        -62
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        -66
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        -91
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -69,
+        -62
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        -69
+      ],
+      "-83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -76,
+        65
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        -94
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        -71
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -86,
+        76
+      ],
+      "73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        -78
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        85
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        -82
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        60
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        76
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -87
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        63
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -76,
+        93
+      ],
+      "62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        69
+      ],
+      "-70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        -83
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        -79
+      ],
+      "-90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -92,
+        71
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        88,
+        -76
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        62
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        71,
+        -69
+      ],
+      "-72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        92,
+        -91
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        81
+      ],
+      "-91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        78,
+        -77
+      ],
+      "-90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        66
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -80,
+        -74
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        63
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        69
+      ],
+      "74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -92
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        -90
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -89
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        -94
+      ],
+      "-84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -73
+      ],
+      "-75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        82
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -66,
+        86
+      ],
+      "-80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        -67
+      ],
+      "-81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        -79
+      ],
+      "-79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        95
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -74,
+        -69
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -66
+      ],
+      "77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        86,
+        86
+      ],
+      "-81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        89,
+        -82
+      ],
+      "76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        61,
+        -81
+      ],
+      "-80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        -66
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        84,
+        80
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        66
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        88,
+        -91
+      ],
+      "-63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        -70
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        -69
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        67
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        -83
+      ],
+      "76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        -61
+      ],
+      "77",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        85,
+        65
+      ],
+      "61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -71,
+        76
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        73
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        -65
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        78
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        75
+      ],
+      "65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        -86
+      ],
+      "-75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        64
+      ],
+      "73",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -89,
+        -62
+      ],
+      "-65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        92
+      ],
+      "70",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        -80
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -65,
+        -74
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        -67
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -62,
+        83
+      ],
+      "84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -74,
+        -64
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        66
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        -72
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        75
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        86
+      ],
+      "-80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        89
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        88,
+        78
+      ],
+      "65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        60
+      ],
+      "92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -79
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        87,
+        -94
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -94,
+        -78
+      ],
+      "-89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        -83
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        65
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        -79
+      ],
+      "-84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        65,
+        -78
+      ],
+      "-84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        75
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -79
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        71,
+        -92
+      ],
+      "-80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        93
+      ],
+      "-60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -71,
+        -95
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        93,
+        83
+      ],
+      "75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        83
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        -61
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        64,
+        86
+      ],
+      "61",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        69,
+        95
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        88
+      ],
+      "-82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        -85
+      ],
+      "71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -64,
+        78
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        85
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -92,
+        86
+      ],
+      "-64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        80
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -76,
+        -93
+      ],
+      "76",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -73,
+        -80
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        91
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -90,
+        -78
+      ],
+      "81",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -77,
+        -70
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        71,
+        -91
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        61,
+        94
+      ],
+      "-79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        -87
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        79
+      ],
+      "83",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        64,
+        94
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        87
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -61,
+        65
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        77,
+        64
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        78
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        -92
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        -62
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        68,
+        69
+      ],
+      "-80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -83
+      ],
+      "-86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        74
+      ],
+      "82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -66,
+        -78
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -86,
+        61
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        82,
+        -90
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -95,
+        95
+      ],
+      "84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -67,
+        84
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -86,
+        72
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -77,
+        -94
+      ],
+      "-65",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        -86
+      ],
+      "-72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        84,
+        -79
+      ],
+      "75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        62,
+        90
+      ],
+      "-87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -94,
+        94
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        75,
+        -80
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        -66
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -79
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -65
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -74,
+        -79
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -89,
+        88
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        88
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        -90
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        62
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        -95
+      ],
+      "-72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        94,
+        -92
+      ],
+      "66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        88
+      ],
+      "-95",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -63,
+        -61
+      ],
+      "-88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        76,
+        -85
+      ],
+      "75",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -79,
+        -72
+      ],
+      "71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        92
+      ],
+      "-90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -68,
+        72
+      ],
+      "89",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -83
+      ],
+      "-74",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -83,
+        90
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -63,
+        -86
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -65,
+        69
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -74,
+        -61
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -66,
+        91
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        73
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        80,
+        75
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        90,
+        -70
+      ],
+      "-66",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -75,
+        91
+      ],
+      "82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        -93
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -66,
+        81
+      ],
+      "60",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        -80
+      ],
+      "-93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        -65
+      ],
+      "-79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        75,
+        -65
+      ],
+      "82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -77,
+        69
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        63
+      ],
+      "-79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        92,
+        -72
+      ],
+      "78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        73,
+        92
+      ],
+      "-94",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        -78
+      ],
+      "72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -93,
+        80
+      ],
+      "80",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        76,
+        86
+      ],
+      "64",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        82
+      ],
+      "63",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -87,
+        63
+      ],
+      "91",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        60,
+        -72
+      ],
+      "-71",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -60,
+        72
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -85,
+        61
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        89,
+        -65
+      ],
+      "67",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        84,
+        80
+      ],
+      "-85",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -84,
+        80
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        88
+      ],
+      "-90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -79,
+        87
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -83,
+        -77
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -67
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        95,
+        -63
+      ],
+      "-92",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -95,
+        67
+      ],
+      "-72",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -82,
+        -76
+      ],
+      "-90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -86,
+        -60
+      ],
+      "69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -88,
+        76
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        63,
+        -62
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        75
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        81,
+        -64
+      ],
+      "88",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        -93
+      ],
+      "82",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -72,
+        -63
+      ],
+      "-62",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        79,
+        65
+      ],
+      "-78",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        75,
+        94
+      ],
+      "79",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -78,
+        -86
+      ],
+      "90",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        81
+      ],
+      "87",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        71,
+        88
+      ],
+      "-69",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        72,
+        -68
+      ],
+      "84",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        67,
+        73
+      ],
+      "86",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -81,
+        71
+      ],
+      "93",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -91,
+        85
+      ],
+      "68",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -70,
+        89
+      ],
+      "85",
+      [],
+      1,
+      1
+    ]
+  }
+]

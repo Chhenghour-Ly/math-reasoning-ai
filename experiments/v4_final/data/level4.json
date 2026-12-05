@@ -1,0 +1,16002 @@
+[
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -612,
+        0,
+        -2,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        374,
+        0,
+        -56,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        184,
+        0,
+        -54,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        32,
+        0,
+        18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        60,
+        0,
+        17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        68,
+        0,
+        -38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        276,
+        0,
+        57,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        598,
+        0,
+        -72,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -684,
+        0,
+        -2,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -84,
+        0,
+        -17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        0,
+        17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        880,
+        0,
+        -84,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        68,
+        0,
+        38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -153,
+        0,
+        8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -99,
+        0,
+        -42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -192,
+        0,
+        -16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        390,
+        0,
+        -9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        0,
+        16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -462,
+        0,
+        -87,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        286,
+        0,
+        -35,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -108,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -315,
+        0,
+        66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        288,
+        0,
+        36,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -432,
+        0,
+        90,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        396,
+        0,
+        -3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        390,
+        0,
+        56,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1080,
+        0,
+        114,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        117,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -312,
+        0,
+        -11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        396,
+        0,
+        3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        598,
+        0,
+        72,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        462,
+        0,
+        -43,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        140,
+        0,
+        -24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        100,
+        0,
+        -20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        128,
+        0,
+        -40,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -72,
+        0,
+        21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -528,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -200,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        280,
+        0,
+        34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -238,
+        0,
+        -20,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        336,
+        0,
+        62,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        70,
+        0,
+        17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -360,
+        0,
+        -87,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -462,
+        0,
+        75,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        437,
+        0,
+        -42,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -216,
+        0,
+        6,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        315,
+        0,
+        36,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        27,
+        0,
+        -12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -272,
+        0,
+        18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -324,
+        0,
+        18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        78,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        51,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -28,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        396,
+        0,
+        -48,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1656,
+        0,
+        -3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -120,
+        0,
+        -42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        48,
+        0,
+        -16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -414,
+        0,
+        87,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -168,
+        0,
+        -17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -36,
+        0,
+        -39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        68,
+        0,
+        21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -528,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        672,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1035,
+        0,
+        114,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        240,
+        0,
+        -44,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        240,
+        0,
+        32,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -60,
+        0,
+        -36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -336,
+        0,
+        -10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        128,
+        0,
+        -32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        312,
+        0,
+        -50,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        228,
+        0,
+        -31,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -176,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -72,
+        0,
+        -18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        126,
+        0,
+        25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        882,
+        0,
+        -21,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -110,
+        0,
+        -17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -4,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        19,
+        0,
+        -20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -252,
+        0,
+        -22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -224,
+        0,
+        -12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        816,
+        0,
+        -82,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -171,
+        0,
+        66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -80,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        432,
+        0,
+        42,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -144,
+        0,
+        -48,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        702,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -306,
+        0,
+        -69,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        80,
+        0,
+        18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        450,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -765,
+        0,
+        -96,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        162,
+        0,
+        -27,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -484,
+        0,
+        -22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        84,
+        0,
+        -36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        378,
+        0,
+        -15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -88,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -209,
+        0,
+        8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        57,
+        0,
+        54,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        0,
+        -18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -88,
+        0,
+        18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        0,
+        22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        630,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -255,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        0,
+        16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        420,
+        0,
+        41,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        102,
+        0,
+        45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        255,
+        0,
+        -36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        0,
+        -11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -192,
+        0,
+        8,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        208,
+        0,
+        29,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        52,
+        0,
+        -17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -288,
+        0,
+        -66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        648,
+        0,
+        -45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        96,
+        0,
+        42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -14,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        45,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        252,
+        0,
+        -54,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -756,
+        0,
+        6,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        182,
+        0,
+        40,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -60,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -102,
+        0,
+        -28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        108,
+        0,
+        -21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        72,
+        0,
+        -30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -176,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        75,
+        0,
+        -20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -480,
+        0,
+        16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        0,
+        25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        108,
+        0,
+        -15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        748,
+        0,
+        78,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -168,
+        0,
+        -45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        160,
+        0,
+        -42,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -288,
+        0,
+        84,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -44,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        312,
+        0,
+        -37,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        90,
+        0,
+        39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        63,
+        0,
+        -16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -68,
+        0,
+        13,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -108,
+        0,
+        30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -35,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        576,
+        0,
+        68,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        21,
+        0,
+        22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -384,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        77,
+        0,
+        -18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -51,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -342,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -374,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -80,
+        0,
+        -16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        100,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        204,
+        0,
+        -29,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        96,
+        0,
+        -28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -270,
+        0,
+        -69,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        28,
+        0,
+        16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        51,
+        0,
+        -20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        54,
+        0,
+        51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        231,
+        0,
+        -32,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        594,
+        0,
+        -39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        35,
+        0,
+        12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        60,
+        0,
+        -23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        140,
+        0,
+        -38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1008,
+        0,
+        -90,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -17,
+        0,
+        16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        0,
+        -15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        741,
+        0,
+        -18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -40,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -252,
+        0,
+        30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        162,
+        0,
+        45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        90,
+        0,
+        -19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1188,
+        0,
+        120,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        176,
+        0,
+        27,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -240,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -120,
+        0,
+        -19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        144,
+        0,
+        24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        323,
+        0,
+        -36,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        216,
+        0,
+        33,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        48,
+        0,
+        -22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        247,
+        0,
+        32,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        100,
+        0,
+        -30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        924,
+        0,
+        24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        864,
+        0,
+        36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -180,
+        0,
+        51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -418,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        120,
+        0,
+        -54,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        228,
+        0,
+        31,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        612,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -102,
+        0,
+        -11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -48,
+        0,
+        -20,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        108,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -320,
+        0,
+        12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        40,
+        0,
+        -13,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -594,
+        0,
+        -93,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        0,
+        -18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -153,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        480,
+        0,
+        44,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        210,
+        0,
+        29,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -253,
+        0,
+        -12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -264,
+        0,
+        -10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        119,
+        0,
+        -24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        132,
+        0,
+        34,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        42,
+        0,
+        -23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -396,
+        0,
+        -14,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -30,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -16,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        52,
+        0,
+        30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -184,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        180,
+        0,
+        33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        96,
+        0,
+        12,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -429,
+        0,
+        72,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -663,
+        0,
+        90,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -300,
+        0,
+        75,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        462,
+        0,
+        -9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        765,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        285,
+        0,
+        34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        255,
+        0,
+        36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -210,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        216,
+        0,
+        -30,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        360,
+        0,
+        -58,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        84,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        78,
+        0,
+        32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        418,
+        0,
+        -60,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        168,
+        0,
+        26,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        34,
+        0,
+        -36,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        690,
+        0,
+        39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        160,
+        0,
+        28,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        207,
+        0,
+        -60,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -70,
+        0,
+        -4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -160,
+        0,
+        -4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        368,
+        0,
+        39,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        368,
+        0,
+        -39,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        8,
+        0,
+        -8,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        176,
+        0,
+        -30,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -133,
+        0,
+        12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        240,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1080,
+        0,
+        -114,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        120,
+        0,
+        -26,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -78,
+        0,
+        45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        300,
+        0,
+        50,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        722,
+        0,
+        76,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        126,
+        0,
+        -3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        322,
+        0,
+        -60,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        414,
+        0,
+        -64,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        90,
+        0,
+        19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -304,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        22,
+        0,
+        24,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -60,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        966,
+        0,
+        -88,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -299,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        441,
+        0,
+        -42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1386,
+        0,
+        -129,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        352,
+        0,
+        -38,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1368,
+        0,
+        129,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -182,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -342,
+        0,
+        -20,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -336,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        144,
+        0,
+        -66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        702,
+        0,
+        -15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -648,
+        0,
+        -90,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        85,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        345,
+        0,
+        38,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        220,
+        0,
+        54,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        54,
+        0,
+        -21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        330,
+        0,
+        -51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -540,
+        0,
+        81,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -460,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -44,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -64,
+        0,
+        28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -360,
+        0,
+        9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        92,
+        0,
+        27,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -21,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        300,
+        0,
+        -50,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        504,
+        0,
+        45,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        285,
+        0,
+        -42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        240,
+        0,
+        34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -315,
+        0,
+        6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -140,
+        0,
+        18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -27,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        624,
+        0,
+        -9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        252,
+        0,
+        32,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -72,
+        0,
+        -32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        190,
+        0,
+        29,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -64,
+        0,
+        -12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -160,
+        0,
+        32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -396,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -12,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        136,
+        0,
+        25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -240,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -320,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        44,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        567,
+        0,
+        -36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -864,
+        0,
+        -12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        864,
+        0,
+        -84,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -70,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -874,
+        0,
+        -8,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -660,
+        0,
+        -14,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        280,
+        0,
+        -34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -247,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -441,
+        0,
+        -84,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -288,
+        0,
+        -84,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        0,
+        17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        192,
+        0,
+        -28,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        198,
+        0,
+        -40,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -396,
+        0,
+        -69,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -22,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -48,
+        0,
+        30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -864,
+        0,
+        108,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        4,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        594,
+        0,
+        -21,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        144,
+        0,
+        -26,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        16,
+        0,
+        8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        110,
+        0,
+        -21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -44,
+        0,
+        18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -24,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -924,
+        0,
+        108,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        168,
+        0,
+        -29,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -220,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        30,
+        0,
+        13,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -99,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -48,
+        0,
+        -30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        60,
+        0,
+        16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -456,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        132,
+        0,
+        60,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        336,
+        0,
+        58,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1152,
+        0,
+        -96,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -234,
+        0,
+        -57,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        936,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        102,
+        0,
+        -45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        360,
+        0,
+        -39,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -480,
+        0,
+        -78,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        345,
+        0,
+        -54,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -240,
+        0,
+        4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        69,
+        0,
+        -66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        42,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        117,
+        0,
+        30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -270,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -399,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -798,
+        0,
+        -4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        66,
+        0,
+        25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        408,
+        0,
+        41,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        256,
+        0,
+        48,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        330,
+        0,
+        37,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1104,
+        0,
+        94,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        399,
+        0,
+        -40,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        45,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -704,
+        0,
+        12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        380,
+        0,
+        -39,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        0,
+        11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -76,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        315,
+        0,
+        -24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -66,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        9,
+        0,
+        -6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        484,
+        0,
+        -44,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -60,
+        0,
+        63,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        230,
+        0,
+        -56,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -704,
+        0,
+        -12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        90,
+        0,
+        -21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        112,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        46,
+        0,
+        25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -162,
+        0,
+        -45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        120,
+        0,
+        38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        400,
+        0,
+        40,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -918,
+        0,
+        -105,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        0,
+        -21,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        384,
+        0,
+        -40,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        18,
+        0,
+        12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -78,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        32,
+        0,
+        -18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -221,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        160,
+        0,
+        -36,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        154,
+        0,
+        -29,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        483,
+        0,
+        44,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        100,
+        0,
+        25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        110,
+        0,
+        -32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -418,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -110,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        95,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        20,
+        0,
+        9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -323,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -192,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        280,
+        0,
+        -54,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -180,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        140,
+        0,
+        -34,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -92,
+        0,
+        -42,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -11,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -70,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -8,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        23,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -759,
+        0,
+        102,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        462,
+        0,
+        64,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        756,
+        0,
+        12,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        225,
+        0,
+        30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        121,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        378,
+        0,
+        45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -91,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        72,
+        0,
+        26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -112,
+        0,
+        9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        396,
+        0,
+        40,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -1518,
+        0,
+        -135,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -46,
+        0,
+        21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        120,
+        0,
+        -23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        160,
+        0,
+        -48,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        483,
+        0,
+        48,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -432,
+        0,
+        -78,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -140,
+        0,
+        6,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -384,
+        0,
+        -8,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -40,
+        0,
+        16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -60,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -726,
+        0,
+        -99,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        448,
+        0,
+        -60,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        68,
+        0,
+        -21,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -54,
+        0,
+        33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -256,
+        0,
+        16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -33,
+        0,
+        36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -63,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -44,
+        0,
+        7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -336,
+        0,
+        -69,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        520,
+        0,
+        -66,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -840,
+        0,
+        2,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -144,
+        0,
+        -57,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        374,
+        0,
+        -39,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        14,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        48,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -18,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        38,
+        0,
+        40,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -324,
+        0,
+        -63,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -132,
+        0,
+        72,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -20,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        105,
+        0,
+        26,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -48,
+        0,
+        8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        714,
+        0,
+        -9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -56,
+        0,
+        6,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        208,
+        0,
+        -42,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        36,
+        0,
+        -18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -264,
+        0,
+        13,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        252,
+        0,
+        46,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -507,
+        0,
+        -78,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        78,
+        0,
+        -19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        33,
+        0,
+        -14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        289,
+        0,
+        -34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -360,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        330,
+        0,
+        52,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -136,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        960,
+        0,
+        -88,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        378,
+        0,
+        39,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -294,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -342,
+        0,
+        20,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        360,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -480,
+        0,
+        84,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        272,
+        0,
+        -33,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        144,
+        0,
+        -39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -144,
+        0,
+        7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        64,
+        0,
+        -24,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -105,
+        0,
+        -16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        429,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -192,
+        0,
+        16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -195,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -6,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        391,
+        0,
+        40,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -63,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        882,
+        0,
+        84,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -72,
+        0,
+        6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -360,
+        0,
+        -66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        180,
+        0,
+        -51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -154,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        69,
+        0,
+        66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -50,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -360,
+        0,
+        -16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -304,
+        0,
+        -22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        255,
+        0,
+        -32,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        456,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1008,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -468,
+        0,
+        -75,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        630,
+        0,
+        -72,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        171,
+        0,
+        48,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        24,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1173,
+        0,
+        -18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -144,
+        0,
+        -42,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -560,
+        0,
+        -12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -110,
+        0,
+        12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -330,
+        0,
+        81,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -368,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        30,
+        0,
+        -11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -66,
+        0,
+        -16,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -189,
+        0,
+        72,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        1035,
+        0,
+        24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -306,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "structural",
+    "equation": [
+      [
+        -360,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7125,
+        0,
+        170,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5106,
+        0,
+        -143,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4828,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4914,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6216,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4352,
+        0,
+        132,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11712,
+        0,
+        9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7728,
+        0,
+        -176,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -8835,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10800,
+        0,
+        60,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15136,
+        0,
+        -4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16554,
+        0,
+        -364,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15246,
+        0,
+        -429,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9760,
+        0,
+        -282,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4410,
+        0,
+        133,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8680,
+        0,
+        -264,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -8804,
+        0,
+        18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9450,
+        0,
+        -276,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12312,
+        0,
+        -314,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7564,
+        0,
+        2,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4920,
+        0,
+        22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14874,
+        0,
+        -423,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9656,
+        0,
+        -6,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13932,
+        0,
+        -334,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        22632,
+        0,
+        -30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5544,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10140,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6674,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5796,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6016,
+        0,
+        -158,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5734,
+        0,
+        33,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7614,
+        0,
+        -175,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        21627,
+        0,
+        -24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7052,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4836,
+        0,
+        140,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10458,
+        0,
+        -292,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -22176,
+        0,
+        516,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14430,
+        0,
+        -417,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6450,
+        0,
+        161,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        20592,
+        0,
+        30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10720,
+        0,
+        294,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        18870,
+        0,
+        33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4928,
+        0,
+        141,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4440,
+        0,
+        -134,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        20250,
+        0,
+        -45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12320,
+        0,
+        -316,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5772,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8265,
+        0,
+        -182,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16821,
+        0,
+        -78,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11180,
+        0,
+        42,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9360,
+        0,
+        -14,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -3720,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5628,
+        0,
+        -17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15312,
+        0,
+        350,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13680,
+        0,
+        28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14694,
+        0,
+        -28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7708,
+        0,
+        12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5673,
+        0,
+        -154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6888,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4288,
+        0,
+        131,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13542,
+        0,
+        -405,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15990,
+        0,
+        51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4320,
+        0,
+        -132,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4140,
+        0,
+        -129,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5610,
+        0,
+        19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6853,
+        0,
+        166,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6660,
+        0,
+        -16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13024,
+        0,
+        28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6745,
+        0,
+        -24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11692,
+        0,
+        -306,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6624,
+        0,
+        164,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7134,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4650,
+        0,
+        137,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7371,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8360,
+        0,
+        183,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5550,
+        0,
+        -149,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19044,
+        0,
+        483,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4514,
+        0,
+        -135,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        17316,
+        0,
+        12,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5913,
+        0,
+        154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -22230,
+        0,
+        519,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5920,
+        0,
+        154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        21120,
+        0,
+        24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13064,
+        0,
+        326,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -23370,
+        0,
+        531,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5616,
+        0,
+        6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9760,
+        0,
+        38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5325,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5640,
+        0,
+        34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6300,
+        0,
+        159,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9246,
+        0,
+        -272,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6675,
+        0,
+        164,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16848,
+        0,
+        18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15438,
+        0,
+        -435,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6399,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19224,
+        0,
+        483,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17388,
+        0,
+        459,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6059,
+        0,
+        156,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17199,
+        0,
+        462,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15006,
+        0,
+        63,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -21528,
+        0,
+        -510,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7050,
+        0,
+        -169,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4575,
+        0,
+        136,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -18492,
+        0,
+        477,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        22230,
+        0,
+        -51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12194,
+        0,
+        -316,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19272,
+        0,
+        -483,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16974,
+        0,
+        39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14760,
+        0,
+        -426,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19380,
+        0,
+        483,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        23085,
+        0,
+        42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4899,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15744,
+        0,
+        54,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5250,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6636,
+        0,
+        -163,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5727,
+        0,
+        -152,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8190,
+        0,
+        -181,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14322,
+        0,
+        -45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5976,
+        0,
+        11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7560,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7440,
+        0,
+        244,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        21150,
+        0,
+        57,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4352,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15498,
+        0,
+        -435,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13020,
+        0,
+        -326,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10500,
+        0,
+        290,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5852,
+        0,
+        -153,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8370,
+        0,
+        183,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19197,
+        0,
+        480,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -26220,
+        0,
+        561,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6348,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13172,
+        0,
+        -326,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13114,
+        0,
+        -8,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        17040,
+        0,
+        -27,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6391,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7176,
+        0,
+        -170,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13056,
+        0,
+        396,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11316,
+        0,
+        26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13064,
+        0,
+        -326,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16380,
+        0,
+        24,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14553,
+        0,
+        42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7832,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5632,
+        0,
+        -24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6776,
+        0,
+        -11,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16206,
+        0,
+        -3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6351,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5874,
+        0,
+        155,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11748,
+        0,
+        -310,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12000,
+        0,
+        -310,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7920,
+        0,
+        178,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4884,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6320,
+        0,
+        -159,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5016,
+        0,
+        142,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5880,
+        0,
+        -14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15604,
+        0,
+        -22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6510,
+        0,
+        -23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7719,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4380,
+        0,
+        -13,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4745,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6557,
+        0,
+        162,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        21648,
+        0,
+        18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -20022,
+        0,
+        -495,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8648,
+        0,
+        186,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10508,
+        0,
+        -6,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4757,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5548,
+        0,
+        -149,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5655,
+        0,
+        22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12482,
+        0,
+        -316,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5760,
+        0,
+        154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5270,
+        0,
+        -23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15732,
+        0,
+        -435,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12834,
+        0,
+        -393,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15840,
+        0,
+        -4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5025,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -20805,
+        0,
+        -504,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9000,
+        0,
+        270,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5850,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5494,
+        0,
+        -15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        18720,
+        0,
+        6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6916,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6764,
+        0,
+        -165,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -22704,
+        0,
+        522,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16353,
+        0,
+        -30,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5368,
+        0,
+        -27,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12596,
+        0,
+        54,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -18009,
+        0,
+        468,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7650,
+        0,
+        -175,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12728,
+        0,
+        -24,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5183,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4920,
+        0,
+        -142,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8060,
+        0,
+        254,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5220,
+        0,
+        147,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6192,
+        0,
+        158,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        17892,
+        0,
+        39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4898,
+        0,
+        141,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4690,
+        0,
+        3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6512,
+        0,
+        -162,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8930,
+        0,
+        -189,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14136,
+        0,
+        414,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4960,
+        0,
+        18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12008,
+        0,
+        310,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13160,
+        0,
+        -328,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8184,
+        0,
+        256,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15678,
+        0,
+        -435,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9120,
+        0,
+        -32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -21600,
+        0,
+        -510,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17112,
+        0,
+        462,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5808,
+        0,
+        154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        19314,
+        0,
+        39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11060,
+        0,
+        -18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10944,
+        0,
+        -8,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6768,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11400,
+        0,
+        -302,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13200,
+        0,
+        26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6319,
+        0,
+        -18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12640,
+        0,
+        -2,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7820,
+        0,
+        -177,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7743,
+        0,
+        -176,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5440,
+        0,
+        149,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15066,
+        0,
+        57,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5680,
+        0,
+        151,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13090,
+        0,
+        324,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15405,
+        0,
+        432,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6142,
+        0,
+        -157,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13320,
+        0,
+        42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8296,
+        0,
+        258,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -8568,
+        0,
+        -10,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4828,
+        0,
+        139,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10944,
+        0,
+        -296,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -18204,
+        0,
+        468,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        23205,
+        0,
+        -18,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6478,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15504,
+        0,
+        432,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14694,
+        0,
+        -51,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -23124,
+        0,
+        528,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13224,
+        0,
+        22,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16732,
+        0,
+        -366,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12032,
+        0,
+        316,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14058,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15642,
+        0,
+        435,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6030,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14880,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9702,
+        0,
+        -280,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6248,
+        0,
+        159,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6396,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5928,
+        0,
+        154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5828,
+        0,
+        -156,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6068,
+        0,
+        156,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12993,
+        0,
+        396,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6840,
+        0,
+        -14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11076,
+        0,
+        298,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8272,
+        0,
+        -182,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7347,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10488,
+        0,
+        -290,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14196,
+        0,
+        338,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4026,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5100,
+        0,
+        143,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5940,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        3660,
+        0,
+        121,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16182,
+        0,
+        -360,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11400,
+        0,
+        70,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5376,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5916,
+        0,
+        19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5292,
+        0,
+        147,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5785,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6882,
+        0,
+        167,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12078,
+        0,
+        -381,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -22278,
+        0,
+        -519,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17670,
+        0,
+        -471,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6375,
+        0,
+        160,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4087,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11532,
+        0,
+        310,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7128,
+        0,
+        7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        3960,
+        0,
+        126,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7007,
+        0,
+        -168,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7553,
+        0,
+        8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -8960,
+        0,
+        -12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        22446,
+        0,
+        3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12780,
+        0,
+        38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5780,
+        0,
+        153,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        17019,
+        0,
+        -96,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6966,
+        0,
+        167,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17253,
+        0,
+        456,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5607,
+        0,
+        -152,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12528,
+        0,
+        30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11180,
+        0,
+        -302,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5200,
+        0,
+        -145,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12420,
+        0,
+        -318,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4216,
+        0,
+        -130,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12870,
+        0,
+        -3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5159,
+        0,
+        144,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5832,
+        0,
+        -153,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -8976,
+        0,
+        -4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7055,
+        0,
+        -168,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4556,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7308,
+        0,
+        -171,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -20586,
+        0,
+        501,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4020,
+        0,
+        127,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5859,
+        0,
+        30,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6150,
+        0,
+        -157,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10370,
+        0,
+        -48,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13572,
+        0,
+        -18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6237,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -25380,
+        0,
+        -552,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11620,
+        0,
+        26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6097,
+        0,
+        24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        18870,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8463,
+        0,
+        -184,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12240,
+        0,
+        -26,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6256,
+        0,
+        160,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7990,
+        0,
+        9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19110,
+        0,
+        483,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15015,
+        0,
+        -426,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16200,
+        0,
+        -9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13860,
+        0,
+        -334,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -21360,
+        0,
+        -507,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6164,
+        0,
+        -25,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5092,
+        0,
+        -143,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11256,
+        0,
+        -302,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5904,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -22680,
+        0,
+        -522,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -16198,
+        0,
+        4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5576,
+        0,
+        -150,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5624,
+        0,
+        -2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13448,
+        0,
+        -328,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4556,
+        0,
+        135,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9900,
+        0,
+        18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5828,
+        0,
+        156,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6461,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -8265,
+        0,
+        8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14820,
+        0,
+        -423,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5795,
+        0,
+        -34,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15996,
+        0,
+        -14,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4347,
+        0,
+        132,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5032,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5460,
+        0,
+        -148,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4422,
+        0,
+        -133,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8360,
+        0,
+        -183,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15642,
+        0,
+        39,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4030,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6162,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -16632,
+        0,
+        -450,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5490,
+        0,
+        -151,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14536,
+        0,
+        342,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8075,
+        0,
+        180,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        25098,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5934,
+        0,
+        -155,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10880,
+        0,
+        -298,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6708,
+        0,
+        -164,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5824,
+        0,
+        -155,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12160,
+        0,
+        -62,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5400,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15624,
+        0,
+        -18,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8649,
+        0,
+        186,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14400,
+        0,
+        -340,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9384,
+        0,
+        -274,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15960,
+        0,
+        -358,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6536,
+        0,
+        -10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9882,
+        0,
+        -40,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        20805,
+        0,
+        -66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5580,
+        0,
+        -152,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6952,
+        0,
+        167,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5676,
+        0,
+        20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9720,
+        0,
+        -282,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5950,
+        0,
+        15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5852,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -18240,
+        0,
+        468,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9636,
+        0,
+        14,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8835,
+        0,
+        -188,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5538,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15652,
+        0,
+        10,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4761,
+        0,
+        138,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15336,
+        0,
+        429,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5396,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6900,
+        0,
+        -17,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6440,
+        0,
+        -162,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7052,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5980,
+        0,
+        27,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4875,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7298,
+        0,
+        171,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12920,
+        0,
+        326,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9928,
+        0,
+        10,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12956,
+        0,
+        -322,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11529,
+        0,
+        372,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15444,
+        0,
+        36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5040,
+        0,
+        -24,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6808,
+        0,
+        -18,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6688,
+        0,
+        12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5568,
+        0,
+        23,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13984,
+        0,
+        -336,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4745,
+        0,
+        -138,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16836,
+        0,
+        93,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6016,
+        0,
+        -30,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12528,
+        0,
+        -30,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4020,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13764,
+        0,
+        408,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7221,
+        0,
+        -170,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        24570,
+        0,
+        3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6660,
+        0,
+        -164,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12420,
+        0,
+        42,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15438,
+        0,
+        63,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4080,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11844,
+        0,
+        314,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4740,
+        0,
+        139,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6624,
+        0,
+        -20,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15540,
+        0,
+        12,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5964,
+        0,
+        -155,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10980,
+        0,
+        -3,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16356,
+        0,
+        -362,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5846,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9520,
+        0,
+        4,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4899,
+        0,
+        2,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        13230,
+        0,
+        -21,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4608,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5208,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6450,
+        0,
+        -161,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6885,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15288,
+        0,
+        350,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5214,
+        0,
+        145,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4473,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        10050,
+        0,
+        -284,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6636,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5888,
+        0,
+        -28,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16644,
+        0,
+        9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6072,
+        0,
+        -19,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15792,
+        0,
+        -20,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6120,
+        0,
+        -22,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -22140,
+        0,
+        516,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17112,
+        0,
+        2,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -6424,
+        0,
+        -15,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        24840,
+        0,
+        -6,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -9916,
+        0,
+        -14,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        16065,
+        0,
+        66,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        20748,
+        0,
+        45,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7476,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14472,
+        0,
+        15,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        21384,
+        0,
+        21,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5760,
+        0,
+        -154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -19092,
+        0,
+        -480,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4964,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11036,
+        0,
+        302,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        17544,
+        0,
+        54,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5576,
+        0,
+        14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4774,
+        0,
+        -139,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6319,
+        0,
+        -160,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6461,
+        0,
+        -162,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        12780,
+        0,
+        -33,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5400,
+        0,
+        147,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17325,
+        0,
+        -456,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14280,
+        0,
+        -414,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15996,
+        0,
+        358,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13908,
+        0,
+        -411,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4836,
+        0,
+        16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6216,
+        0,
+        158,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6882,
+        0,
+        -167,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        4736,
+        0,
+        138,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        15272,
+        0,
+        -350,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5280,
+        0,
+        -14,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5394,
+        0,
+        -149,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9120,
+        0,
+        -272,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6806,
+        0,
+        165,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4536,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        11658,
+        0,
+        -308,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7020,
+        0,
+        168,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4599,
+        0,
+        10,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -13536,
+        0,
+        44,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        9796,
+        0,
+        -282,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7392,
+        0,
+        4,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10854,
+        0,
+        28,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -11424,
+        0,
+        32,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -17940,
+        0,
+        -471,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5880,
+        0,
+        -154,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -18693,
+        0,
+        480,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        18972,
+        0,
+        -75,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8004,
+        0,
+        179,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        8320,
+        0,
+        258,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4697,
+        0,
+        16,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5589,
+        0,
+        150,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5440,
+        0,
+        -12,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5056,
+        0,
+        143,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -15525,
+        0,
+        432,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -20826,
+        0,
+        501,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        7885,
+        0,
+        -178,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5103,
+        0,
+        -144,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -10332,
+        0,
+        -38,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5796,
+        0,
+        155,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        18480,
+        0,
+        -9,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -12150,
+        0,
+        12,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -3900,
+        0,
+        5,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5700,
+        0,
+        -35,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -5698,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -14136,
+        0,
+        34,
+        0,
+        2
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5590,
+        0,
+        151,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        17220,
+        0,
+        36,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -23229,
+        0,
+        -528,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        14136,
+        0,
+        -42,
+        0,
+        -3
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -7656,
+        0,
+        1,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        5520,
+        0,
+        -149,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        6097,
+        0,
+        158,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  },
+  {
+    "regime": "numerical",
+    "equation": [
+      [
+        -4544,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "0",
+      [],
+      1,
+      1
+    ]
+  }
+]
